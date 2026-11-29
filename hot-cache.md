@@ -1,6 +1,6 @@
 ---
 tipo: hot-cache
-atualizado: 2026-11-28
+atualizado: 2026-11-29
 janela_palavras: 302
 limite: 500
 ---
@@ -91,37 +91,43 @@ durante a rotina do relatório mensal.
 - Obsidian: Templates → `meta/templates/`; anexos → `raw/assets/`; instalar Dataview
 - Vigilância automática via `/schedule` — só faz sentido a partir de out/2027
 
-### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 72x seguidas: 09-18 a 11-28, setenta e um dias corridos, dez semanas e um dia)
+### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 73x seguidas: 09-18 a 11-29, setenta e dois dias corridos, dez semanas e dois dias)
 
 O `cacador-ofertas` roda em agendamento autônomo diário, mas **`WebFetch` e `curl` direto estão
-sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 11-28
+sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 11-29
 (`curl` para `example.com` (controle), KAYAK, Kiwi.com, Skyscanner e Google devolveu
 `CONNECT tunnel failed, response 403` nos cinco, inclusive o
 controle; `WebFetch` direto para KAYAK devolveu `getaddrinfo ENOTFOUND`).
 Só `WebSearch` funciona para preço, e devolve snippets agregados/cacheados de baixíssima confiança
 (sem data específica confirmada, 1 passageiro, sem bagagem) — **não serve para montar a linha de base
 real de ago–set/2027**.
-Rodada de 11-28 repetiu o teste extra: busca dedicada por GIG-MXP em **set/2028** (checar se a venda já
+Rodada de 11-29 repetiu o teste extra: busca dedicada por GIG-MXP em **set/2028** (checar se a venda já
 abriu). Resultado: nenhuma disponibilidade real encontrada — nenhuma fonte citou data além de 2027.
 A venda ainda não abriu, sem evidência de antecipação sobre a regra de ~330 dias já registrada
 (projeção ~21/10/2027).
 
-Rotina operacional desta rodada: repositório encontrado em `HEAD` *detached*, 8 commits atrás de
-`origin/master` (mesmo padrão recorrente de ponteiro local atrasado) — corrigido com
-`git checkout master && git merge --ff-only origin/master`, sem perda de trabalho.
-**Decisão do Fabio pendente desde 09-20, agora com 72 rodadas seguidas (69 dias corridos) sem
+**⚠️ Achado novo desta rodada (11-29), fora do escopo de preços:** o pipeline de `git push` estava
+quebrado desde pelo menos a 69ª rodada (11-25) — quatro rodadas seguidas (69ª a 72ª) ficaram commitadas
+*localmente* mas nunca chegaram a `origin/master`, porque a correção padrão de "HEAD detached" usada em
+toda sessão anterior (`git checkout master && git merge --ff-only origin/master`) só atualiza o
+`master` local a partir do remoto — nunca dispara o `push` de volta. `git fetch` confirmou que nenhum
+trabalho foi perdido (os 10 commits pendentes, incluindo os registros das issues #70–#73, estavam
+intactos); corrigido nesta rodada com `git push -u origin master` logo após o fast-forward.
+**Daqui em diante, o procedimento de correção de HEAD detached deve sempre terminar em `push`.**
+
+Rotina operacional desta rodada: repositório encontrado em `HEAD` *detached*, 10 commits **à frente**
+de `origin/master` (não atrás, ver achado acima) — corrigido com
+`git checkout master && git merge --ff-only eaba192 && git push -u origin master`.
+**Decisão do Fabio pendente desde 09-20, agora com 73 rodadas seguidas (70 dias corridos) sem
 resposta:** (a) reduzir a frequência do agendamento, (b) montar alerta de tarifa nativo (Google
 Flights/KAYAK, fora deste agente), ou (c) pedir liberação de egress para sites de passagem
-especificamente.
-**🔔 Esta rodada (11-28) reescalou por notificação push**, conforme combinado na rodada de 11-27: a
-reescalação natural projetada caía exatamente hoje e a pendência continuou sem resposta — terceira
-reescalação direta desde a nota de 09-20 (depois de 10-17 e 11-07, vinte e um dias atrás). Sem resposta
-do Fabio ainda nesta rodada, a próxima reescalação natural cai em torno de **19/12** (padrão de ~21 dias
-entre reescalações); se a pendência continuar sem fato novo, não reescalar antes disso.
-Detalhe completo em [[historico-de-precos]], nota de 2026-11-28.
+especificamente. Última reescalação por push em 11-28 (terceira desde a nota de 09-20); **esta rodada
+não reescala de novo** — próxima reescalação natural projetada para perto de **19/12** (padrão de
+~21 dias), sem fato novo sobre o bloqueio em si desde 11-07.
+Detalhe completo em [[historico-de-precos]], nota de 2026-11-29.
 
 **Pendência de manutenção (desde 10-14, ainda não resolvida):** [[historico-de-precos]] passou de 650
-linhas (agora bem acima de 1.400), acima do limite de ~400 linhas recomendado pelo `CLAUDE.md` §2 — considerar
+linhas (agora bem acima de 1.450), acima do limite de ~400 linhas recomendado pelo `CLAUDE.md` §2 — considerar
 arquivar rodadas mais antigas em sub-página numa próxima sessão com o Fabio no circuito (fora do
 escopo de uma coleta diária autônoma).
 
