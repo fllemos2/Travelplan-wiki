@@ -1218,3 +1218,5 @@ isso — só o extrato dele.
 - Veredito: **PASSA** — mesmo motivo estrutural das setenta e duas rodadas anteriores. Gatilho #1 continua ⏸️ pausado. Caso A (sem-dados).
 - Pendente: decisão do Fabio sobre as três opções da nota de 09-20 completa **setenta dias corridos** sem resposta — um dia desde a última notificação push (11-28); **sem novo push nesta rodada** (próxima reescalação natural projetada para perto de 19/12, padrão de ~21 dias). Pendência de manutenção ([[historico-de-precos]] acima do limite de ~400 linhas do `CLAUDE.md` §2, agora bem acima de 1.450 linhas) continua não resolvida, fora do escopo de uma coleta diária autônoma.
 - **Achado novo desta rodada:** pipeline de `git push` quebrado havia 4 rodadas (69ª–72ª nunca chegaram ao remoto) — corrigido, ver nota acima. Recomenda-se revisar o procedimento de "HEAD detached" para sempre terminar em `push`.
+- Issue GitHub criada via `gh api` (REST, `gh issue create` falhou com `GraphQL is not available`, mesmo erro das rodadas anteriores), caso A (sem-dados): https://github.com/fllemos2/Travelplan-wiki/issues/74
+- Commit desta rodada: `fd4d94f`.
