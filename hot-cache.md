@@ -1,6 +1,6 @@
 ---
 tipo: hot-cache
-atualizado: 2026-11-29
+atualizado: 2026-11-30
 janela_palavras: 302
 limite: 500
 ---
@@ -91,20 +91,21 @@ durante a rotina do relatório mensal.
 - Obsidian: Templates → `meta/templates/`; anexos → `raw/assets/`; instalar Dataview
 - Vigilância automática via `/schedule` — só faz sentido a partir de out/2027
 
-### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 73x seguidas: 09-18 a 11-29, setenta e dois dias corridos, dez semanas e dois dias)
+### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 74x seguidas: 09-18 a 11-30, setenta e três dias corridos, dez semanas e três dias)
 
 O `cacador-ofertas` roda em agendamento autônomo diário, mas **`WebFetch` e `curl` direto estão
-sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 11-29
+sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 11-30
 (`curl` para `example.com` (controle), KAYAK, Kiwi.com, Skyscanner e Google devolveu
 `CONNECT tunnel failed, response 403` nos cinco, inclusive o
-controle; `WebFetch` direto para KAYAK devolveu `getaddrinfo ENOTFOUND`).
+controle, com o log do proxy confirmando `connect_rejected`/403).
 Só `WebSearch` funciona para preço, e devolve snippets agregados/cacheados de baixíssima confiança
 (sem data específica confirmada, 1 passageiro, sem bagagem) — **não serve para montar a linha de base
 real de ago–set/2027**.
-Rodada de 11-29 repetiu o teste extra: busca dedicada por GIG-MXP em **set/2028** (checar se a venda já
+Rodada de 11-30 repetiu o teste extra: busca dedicada por GIG-MXP em **set/2028** (checar se a venda já
 abriu). Resultado: nenhuma disponibilidade real encontrada — nenhuma fonte citou data além de 2027.
 A venda ainda não abriu, sem evidência de antecipação sobre a regra de ~330 dias já registrada
-(projeção ~21/10/2027).
+(projeção ~21/10/2027). Pendência do Fabio (nota de 09-20) agora em **71 dias corridos** sem resposta;
+próxima reescalação natural projetada para perto de 19/12.
 
 **⚠️ Achado novo desta rodada (11-29), fora do escopo de preços:** o pipeline de `git push` estava
 quebrado desde pelo menos a 69ª rodada (11-25) — quatro rodadas seguidas (69ª a 72ª) ficaram commitadas
