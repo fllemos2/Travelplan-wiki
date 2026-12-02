@@ -1254,5 +1254,5 @@ isso — só o extrato dele.
 - Atualizadas: [[historico-de-precos]] (nova seção narrativa "septuagésima sexta rodada" + resumo "setenta e seis rodadas" + frontmatter `atualizado: 2026-12-02`); `log.md` (esta entrada); `hot-cache.md` (contadores de rodada/dias atualizados).
 - Veredito: **PASSA** — mesmo motivo estrutural das setenta e cinco rodadas anteriores. Gatilho #1 continua ⏸️ pausado. Caso A (sem-dados).
 - Pendente: decisão do Fabio sobre as três opções da nota de 09-20 completa **setenta e três dias corridos** sem resposta — quatro dias desde a última notificação push (11-28); **sem novo push nesta rodada** (próxima reescalação natural projetada para perto de 19/12, padrão de ~21 dias, sem fato novo sobre o bloqueio em si desde 11-07). Pendência de manutenção ([[historico-de-precos]] acima do limite de ~400 linhas do `CLAUDE.md` §2, agora acima de 1.490 linhas) continua não resolvida, fora do escopo de uma coleta diária autônoma.
-- Issue GitHub: ver nota abaixo (criada via `gh api`, URL registrada após a criação).
-- Commit desta rodada: (registrado após commit).
+- Issue GitHub criada via `gh api` (REST, `--input` com JSON gerado por `python3 -c json.dumps`; `gh issue create` continua indisponível — GraphQL não suportado neste ambiente), caso A (sem-dados): https://github.com/fllemos2/Travelplan-wiki/issues/77
+- Commit desta rodada: `47500c3`.
