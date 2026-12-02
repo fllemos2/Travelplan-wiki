@@ -1244,3 +1244,15 @@ isso — só o extrato dele.
 - Pendente: decisão do Fabio sobre as três opções da nota de 09-20 completa **setenta e dois dias corridos** sem resposta — três dias desde a última notificação push (11-28); **sem novo push nesta rodada** (próxima reescalação natural projetada para perto de 19/12, padrão de ~21 dias). Pendência de manutenção ([[historico-de-precos]] acima do limite de ~400 linhas do `CLAUDE.md` §2, agora acima de 1.480 linhas) continua não resolvida, fora do escopo de uma coleta diária autônoma.
 - Issue GitHub criada via `gh api` (REST, `--input` com JSON gerado por `python3 -c json.dumps`; `gh issue create` continua indisponível — GraphQL não suportado neste ambiente), caso A (sem-dados): https://github.com/fllemos2/Travelplan-wiki/issues/76
 - Commit desta rodada: `d03382c`.
+
+## [2026-12-02] ofertas | Caçador de Ofertas — septuagésima sexta coleta autônoma agendada (bloqueio confirmado pela 76ª vez, setenta e cinco dias corridos)
+
+- Repositório encontrado em `HEAD` *detached* na mesma ponta de `origin/master` (sem commits perdidos) — corrigido com `git checkout master && git merge --ff-only origin/master`, fast-forward de 2 commits.
+- Rede: `curl` direto via `Bash` para `example.com` (controle), KAYAK, Kiwi.com, Skyscanner, Google Flights e Hopper → `CONNECT tunnel failed, response 403` nos seis (inclusive o controle), log do proxy confirma `connect_rejected`/403. Mesmo bloqueio estrutural de rede, sem nenhum sinal de melhora em setenta e cinco dias corridos.
+- `WebSearch` (único canal funcional) rodou três buscas (GIG-MXP ago-set/2027, CDG-GIG/PAR-RIO set/2027, GIG-MXP set/2028) e não trouxe nenhuma âncora nova além do índice cacheado já conhecido. Busca dedicada para GIG-MXP em set/2028 não encontrou nenhuma disponibilidade real de voo para aquele mês. Sem evidência de abertura de vendas para set/2028.
+- Nenhum preço com confiança suficiente (data real ago–set/2027, origem GIG, 3 passageiros, bagagem despachada) abaixo do teto de referência R$ 4.457/pessoa.
+- Atualizadas: [[historico-de-precos]] (nova seção narrativa "septuagésima sexta rodada" + resumo "setenta e seis rodadas" + frontmatter `atualizado: 2026-12-02`); `log.md` (esta entrada); `hot-cache.md` (contadores de rodada/dias atualizados).
+- Veredito: **PASSA** — mesmo motivo estrutural das setenta e cinco rodadas anteriores. Gatilho #1 continua ⏸️ pausado. Caso A (sem-dados).
+- Pendente: decisão do Fabio sobre as três opções da nota de 09-20 completa **setenta e três dias corridos** sem resposta — quatro dias desde a última notificação push (11-28); **sem novo push nesta rodada** (próxima reescalação natural projetada para perto de 19/12, padrão de ~21 dias, sem fato novo sobre o bloqueio em si desde 11-07). Pendência de manutenção ([[historico-de-precos]] acima do limite de ~400 linhas do `CLAUDE.md` §2, agora acima de 1.490 linhas) continua não resolvida, fora do escopo de uma coleta diária autônoma.
+- Issue GitHub: ver nota abaixo (criada via `gh api`, URL registrada após a criação).
+- Commit desta rodada: (registrado após commit).

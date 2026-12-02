@@ -1,6 +1,6 @@
 ---
 tipo: hot-cache
-atualizado: 2026-12-01
+atualizado: 2026-12-02
 janela_palavras: 302
 limite: 500
 ---
@@ -91,20 +91,20 @@ durante a rotina do relatório mensal.
 - Obsidian: Templates → `meta/templates/`; anexos → `raw/assets/`; instalar Dataview
 - Vigilância automática via `/schedule` — só faz sentido a partir de out/2027
 
-### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 75x seguidas: 09-18 a 12-01, setenta e quatro dias corridos, dez semanas e quatro dias)
+### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 76x seguidas: 09-18 a 12-02, setenta e cinco dias corridos, dez semanas e cinco dias)
 
 O `cacador-ofertas` roda em agendamento autônomo diário, mas **`WebFetch` e `curl` direto estão
-sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-01
-(`curl` para `example.com` (controle), KAYAK, Kiwi.com, Skyscanner e Google devolveu
-`CONNECT tunnel failed, response 403` nos cinco, inclusive o
+sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-02
+(`curl` para `example.com` (controle), KAYAK, Kiwi.com, Skyscanner, Google Flights e Hopper devolveu
+`CONNECT tunnel failed, response 403` nos seis, inclusive o
 controle, com o log do proxy confirmando `connect_rejected`/403).
 Só `WebSearch` funciona para preço, e devolve snippets agregados/cacheados de baixíssima confiança
 (sem data específica confirmada, 1 passageiro, sem bagagem) — **não serve para montar a linha de base
 real de ago–set/2027**.
-Rodada de 12-01 repetiu o teste extra: busca dedicada por GIG-MXP em **set/2028** (checar se a venda já
+Rodada de 12-02 repetiu o teste extra: busca dedicada por GIG-MXP em **set/2028** (checar se a venda já
 abriu). Resultado: nenhuma disponibilidade real encontrada — nenhuma fonte citou data além de 2027.
 A venda ainda não abriu, sem evidência de antecipação sobre a regra de ~330 dias já registrada
-(projeção ~21/10/2027). Pendência do Fabio (nota de 09-20) agora em **72 dias corridos** sem resposta;
+(projeção ~21/10/2027). Pendência do Fabio (nota de 09-20) agora em **73 dias corridos** sem resposta;
 próxima reescalação natural projetada para perto de 19/12 (padrão de ~21 dias desde a última, em 11-28;
 sem fato novo sobre o bloqueio em si desde 11-07, então esta rodada não reescala de novo).
 
@@ -113,13 +113,14 @@ tarifa nativo (Google Flights/KAYAK, fora deste agente), ou (c) pedir liberaçã
 passagem especificamente.
 
 **Pipeline de git estável:** o bug de `push` que deixou quatro rodadas (69ª–72ª) presas localmente sem
-chegar a `origin/master` foi corrigido na 73ª rodada (11-29) — desde então (73ª, 74ª, 75ª) o remoto
-chega sincronizado ao abrir a sessão, sem acúmulo. Regra fixada: toda correção de `HEAD detached` termina
+chegar a `origin/master` foi corrigido na 73ª rodada (11-29) — desde então (73ª–76ª) o remoto
+chega sincronizado ao abrir a sessão, embora a 76ª tenha encontrado `HEAD detached` de novo (sem commits
+perdidos, resolvido com fast-forward). Regra fixada: toda correção de `HEAD detached` termina
 em `git push`.
-Detalhe completo em [[historico-de-precos]], nota de 2026-12-01.
+Detalhe completo em [[historico-de-precos]], nota de 2026-12-02.
 
 **Pendência de manutenção (desde 10-14, ainda não resolvida):** [[historico-de-precos]] passou de 650
-linhas (agora bem acima de 1.450), acima do limite de ~400 linhas recomendado pelo `CLAUDE.md` §2 — considerar
+linhas (agora acima de 1.490), acima do limite de ~400 linhas recomendado pelo `CLAUDE.md` §2 — considerar
 arquivar rodadas mais antigas em sub-página numa próxima sessão com o Fabio no circuito (fora do
 escopo de uma coleta diária autônoma).
 
