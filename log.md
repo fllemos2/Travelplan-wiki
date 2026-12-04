@@ -1275,4 +1275,5 @@ isso — só o extrato dele.
 - Atualizadas: [[historico-de-precos]] (compactação + nova entrada "septuagésima oitava rodada" + `atualizado: 2026-12-04`); `log.md` (esta entrada).
 - Veredito: **PASSA (Caso A — sem dados novos).** Gatilho #1 continua ⏸️ pausado. Hoje (2026-12-04) ainda é antes de out/2027; busca em set/2028 não se aplica (Caso D), mas a janela ago-set/2027 foi tentada normalmente.
 - Pendente (inalterado, fora do escopo desta coleta): decisão do Fabio sobre as três opções da nota de 09-20 (reduzir cadência / alerta nativo / liberar egress) — sem resposta desde então. Próxima reescalação natural projetada para ~19/12 caso continue sem resposta; nenhuma reescalação nova enviada nesta rodada.
-- Issue GitHub: ver link no fechamento desta rodada (criada via `gh api`, pois `gh issue create`/`gh repo view` retornam HTTP 403 — GraphQL não suportado neste ambiente, conforme aviso da sessão).
+- Issue GitHub criada via `gh api` (REST — `gh issue create`/`gh repo view` retornam HTTP 403, GraphQL não suportado neste ambiente), caso A (sem-dados): https://github.com/fllemos2/Travelplan-wiki/issues/79
+- Commit desta rodada: `dd559d2`.
