@@ -1277,3 +1277,15 @@ isso — só o extrato dele.
 - Pendente (inalterado, fora do escopo desta coleta): decisão do Fabio sobre as três opções da nota de 09-20 (reduzir cadência / alerta nativo / liberar egress) — sem resposta desde então. Próxima reescalação natural projetada para ~19/12 caso continue sem resposta; nenhuma reescalação nova enviada nesta rodada.
 - Issue GitHub criada via `gh api` (REST — `gh issue create`/`gh repo view` retornam HTTP 403, GraphQL não suportado neste ambiente), caso A (sem-dados): https://github.com/fllemos2/Travelplan-wiki/issues/79
 - Commit desta rodada: `dd559d2`.
+
+## [2026-12-05] ofertas | Caçador de Ofertas — septuagésima nona coleta autônoma agendada (bloqueio confirmado pela 79ª vez)
+
+- Repositório encontrado em `HEAD` *detached*, 2 commits à frente de `origin/master` (a 78ª rodada havia comitado localmente mas o fast-forward de `master` não tinha sido aplicado — nenhum commit perdido, origin já tinha os dois commits). Corrigido com `git checkout master && git merge --ff-only`.
+- `curl` direto para `example.com` (controle), `www.kayak.com.br`, `www.kiwi.com` e `www.skyscanner.com.br` → `CONNECT tunnel failed, response 403` nos quatro, inclusive o controle. Mesmo bloqueio estrutural de rede confirmado pela 79ª vez seguida.
+- `WebSearch` (3 buscas: GIG-MXP ago-set/2027, CDG-GIG set/2027, GIG-FCO/VCE ago-set/2027) — mesmo índice cacheado das rodadas anteriores, nenhuma âncora nova com data real dentro de ago-set/2027 e origem GIG confirmada; valores encontrados (FlyTAP, Kayak, Momondo, Trip.com) ficam dentro dos intervalos já registrados em **Linha de base por rota**. Set/2028 não testado (ainda antes de out/2027).
+- Nenhum preço com confiança suficiente abaixo do teto de referência R$ 4.457/pessoa.
+- Atualizadas: [[historico-de-precos]] (nova entrada "septuagésima nona rodada" + `atualizado: 2026-12-05`); `log.md` (esta entrada). `hot-cache.md` sem alteração de conteúdo além da data de rodada.
+- Veredito: **PASSA (Caso A — sem dados novos).** Gatilho #1 continua ⏸️ pausado.
+- Pendente (inalterado): decisão do Fabio sobre as três opções da nota de 09-20 — sem resposta desde então, 7 dias desde a última reescalação por push (11-28). Próxima reescalação natural projetada para ~19/12; nenhuma reescalação nova enviada nesta rodada.
+- Issue GitHub criada via `gh api` (REST — `gh issue create` continua indisponível, GraphQL não suportado neste ambiente), caso A (sem-dados): PENDENTE_URL
+- Commit desta rodada: PENDENTE_HASH.

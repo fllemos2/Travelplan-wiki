@@ -1,6 +1,6 @@
 ---
 tipo: hot-cache
-atualizado: 2026-12-04
+atualizado: 2026-12-05
 janela_palavras: 302
 limite: 500
 ---
@@ -91,13 +91,12 @@ durante a rotina do relatório mensal.
 - Obsidian: Templates → `meta/templates/`; anexos → `raw/assets/`; instalar Dataview
 - Vigilância automática via `/schedule` — só faz sentido a partir de out/2027
 
-### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 77x seguidas: 09-18 a 12-03, setenta e seis dias corridos, dez semanas e seis dias)
+### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 79x seguidas: 09-18 a 12-05)
 
 O `cacador-ofertas` roda em agendamento autônomo diário, mas **`WebFetch` e `curl` direto estão
-sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-04
-(`curl` para `kayak.com.br` → `403 CONNECT tunnel failed`; `WebFetch` em `mundi.com.br` → DNS não
-resolvido, host fora do domínio permitido da sessão). 78 rodadas seguidas (09-18 a 12-04) com o mesmo
-resultado.
+sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-05
+(`curl` para `example.com` (controle), KAYAK, Kiwi e Skyscanner → `403 CONNECT tunnel failed` nos
+quatro, inclusive o controle). 79 rodadas seguidas (09-18 a 12-05) com o mesmo resultado.
 Só `WebSearch` funciona para preço, e devolve snippets agregados/cacheados de baixíssima confiança
 (sem data específica confirmada, 1 passageiro, sem bagagem) — **não serve para montar a linha de base
 real de ago–set/2027**.
@@ -109,7 +108,9 @@ então a 78ª rodada não reescala de novo).
 tarifa nativo (Google Flights/KAYAK, fora deste agente), ou (c) pedir liberação de egress para sites de
 passagem especificamente.
 
-**Pipeline de git estável:** sem `HEAD detached` na 78ª rodada (12-04) — `git status` limpo, push normal.
+**Pipeline de git:** `HEAD detached` recorreu na 79ª rodada (12-05) — local estava 2 commits à frente de
+`origin/master` (78ª rodada comitou mas o fast-forward de `master` não tinha sido aplicado; origin já
+tinha os dois commits, nada perdido). Corrigido com `git checkout master && git merge --ff-only`.
 Detalhe completo em [[historico-de-precos]], nota de 2026-12-02.
 
 **Pendência de manutenção — RESOLVIDA em 12-04:** [[historico-de-precos]] tinha passado de 1.487 linhas
