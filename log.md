@@ -1289,3 +1289,13 @@ isso — só o extrato dele.
 - Pendente (inalterado): decisão do Fabio sobre as três opções da nota de 09-20 — sem resposta desde então, 7 dias desde a última reescalação por push (11-28). Próxima reescalação natural projetada para ~19/12; nenhuma reescalação nova enviada nesta rodada.
 - Issue GitHub criada via `gh api` (REST — `gh issue create` continua indisponível, GraphQL não suportado neste ambiente), caso A (sem-dados): https://github.com/fllemos2/Travelplan-wiki/issues/80
 - Commit desta rodada: `8c87c60`.
+
+## [2026-12-06] ofertas | Caçador de Ofertas — octogésima coleta autônoma agendada (bloqueio confirmado pela 80ª vez)
+
+- Repositório encontrado em `HEAD` *detached*, 2 commits à frente de `origin/master` (a 79ª rodada havia comitado localmente, mas o `push` nunca foi feito — diferente da recorrência de 12-05, esta vez `origin` não tinha os commits). Corrigido com `git checkout master && git merge --ff-only` + `git push`, nenhum commit perdido. Segunda rodada seguida com o mesmo sintoma (também em 12-05) — se repetir uma terceira vez, investigar o agendamento em si.
+- `curl` direto para `example.com` (controle), `www.kayak.com.br`, `www.kiwi.com` e `www.skyscanner.com.br` → `CONNECT tunnel failed, response 403` nos quatro, inclusive o controle. Mesmo bloqueio estrutural de rede confirmado pela 80ª vez seguida.
+- `WebSearch` (4 buscas: GIG-MXP ago-set/2027, CDG-GIG set/2027, GIG-FCO/VCE ago-set/2027, abertura de vendas set/2028) — mesmo índice cacheado das rodadas anteriores, nenhuma âncora nova com data real dentro de ago-set/2027 e origem GIG confirmada; valores encontrados (FlyTAP, Kayak, Air France, Decolar) ficam dentro dos intervalos já registrados em **Linha de base por rota**. Nenhuma evidência de abertura de vendas para set/2028.
+- Nenhum preço com confiança suficiente abaixo do teto de referência R$ 4.457/pessoa.
+- Atualizadas: [[historico-de-precos]] (nova entrada "octogésima rodada" + `atualizado: 2026-12-06`); `log.md` (esta entrada); `hot-cache.md` (contagem de rodadas e nota de git).
+- Veredito: **PASSA (Caso A — sem dados novos).** Gatilho #1 continua ⏸️ pausado.
+- Pendente (inalterado): decisão do Fabio sobre as três opções da nota de 09-20 — sem resposta desde então, 8 dias desde a última reescalação por push (11-28). Próxima reescalação natural projetada para ~19/12; nenhuma reescalação nova enviada nesta rodada.
