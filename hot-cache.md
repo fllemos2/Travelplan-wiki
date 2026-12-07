@@ -91,29 +91,26 @@ durante a rotina do relatório mensal.
 - Obsidian: Templates → `meta/templates/`; anexos → `raw/assets/`; instalar Dataview
 - Vigilância automática via `/schedule` — só faz sentido a partir de out/2027
 
-### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 80x seguidas: 09-18 a 12-06)
+### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 81x seguidas: 09-18 a 12-07)
 
 O `cacador-ofertas` roda em agendamento autônomo diário, mas **`WebFetch` e `curl` direto estão
-sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-06
-(`curl` para `example.com` (controle), KAYAK, Kiwi e Skyscanner → `403 CONNECT tunnel failed` nos
-quatro, inclusive o controle). 80 rodadas seguidas (09-18 a 12-06) com o mesmo resultado.
+sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-07
+(`curl` para `example.com` (controle), KAYAK e Kiwi → `403 CONNECT tunnel failed` nos três, inclusive
+o controle). 81 rodadas seguidas (09-18 a 12-07) com o mesmo resultado.
 Só `WebSearch` funciona para preço, e devolve snippets agregados/cacheados de baixíssima confiança
 (sem data específica confirmada, 1 passageiro, sem bagagem) — **não serve para montar a linha de base
 real de ago–set/2027**.
 Pendência do Fabio (nota de 09-20) segue sem resposta; próxima reescalação natural projetada para perto
 de 19/12 (padrão de ~21 dias desde a última, em 11-28; sem fato novo sobre o bloqueio em si desde 11-07,
-então a 80ª rodada não reescala de novo).
+então a 81ª rodada não reescala de novo).
 
 **Decisão do Fabio pendente desde 09-20** (a) reduzir a frequência do agendamento, (b) montar alerta de
 tarifa nativo (Google Flights/KAYAK, fora deste agente), ou (c) pedir liberação de egress para sites de
 passagem especificamente.
 
-**Pipeline de git:** `HEAD detached` recorreu de novo na 80ª rodada (12-06) — local estava 2 commits à
-frente de `origin/master` (79ª rodada comitou mas o push nunca aconteceu; origin não tinha os dois
-commits desta vez, diferente da recorrência anterior). Corrigido com
-`git checkout master && git merge --ff-only` + `git push`, nada perdido. Esta é a segunda rodada seguida
-com o mesmo sintoma (também em 12-05) — se repetir uma terceira vez, vale investigar o agendamento em si,
-não só corrigir no braço. Detalhe completo em [[historico-de-precos]], nota de 2026-12-06.
+**Pipeline de git:** sem recorrência de `HEAD detached` na 81ª rodada (12-07) — repositório local estava
+limpo e sincronizado com `origin/master` ao início da sessão, diferente das duas rodadas anteriores
+(12-05 e 12-06). Detalhe completo em [[historico-de-precos]], nota de 2026-12-07.
 
 **Pendência de manutenção — RESOLVIDA em 12-04:** [[historico-de-precos]] tinha passado de 1.487 linhas
 (acima do limite de ~400 linhas do `CLAUDE.md` §2) por causa de 77 entradas diárias quase idênticas.

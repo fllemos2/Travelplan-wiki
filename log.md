@@ -1301,3 +1301,12 @@ isso — só o extrato dele.
 - Pendente (inalterado): decisão do Fabio sobre as três opções da nota de 09-20 — sem resposta desde então, 8 dias desde a última reescalação por push (11-28). Próxima reescalação natural projetada para ~19/12; nenhuma reescalação nova enviada nesta rodada.
 - Issue GitHub criada via `gh api` (REST — `gh issue create` continua indisponível, GraphQL não suportado neste ambiente), caso A (sem-dados): https://github.com/fllemos2/Travelplan-wiki/issues/81
 - Commit desta rodada: `f1a9afd`.
+
+## [2026-12-07] ofertas | Caçador de Ofertas — octogésima primeira coleta autônoma agendada (bloqueio confirmado pela 81ª vez)
+
+- `curl` para `example.com` (controle), `kayak.com.br` e `kiwi.com` → `403 connect_rejected` nos três, inclusive o controle. Mesmo bloqueio estrutural de rede desde 2026-09-18 (82 dias corridos), sem sinal de melhora.
+- `WebSearch` (3 buscas: GIG-MXP ago-set/2027, CDG-GIG set/2027, abertura de vendas set/2028): nenhuma cotação real dentro da janela ago-set/2027 com GIG, 3 pax e bagagem despachada. Mesma categoria de ruído de agregador já registrada (teasers, médias sem ano, datas de calendário fora da janela-alvo). Sem evidência de abertura de vendas para set/2028.
+- Atualizadas: [[historico-de-precos]] (nova entrada "octogésima primeira rodada" + `atualizado: 2026-12-07`); `log.md` (esta entrada); `hot-cache.md` (contagem de rodadas).
+- Veredito: **PASSA (Caso A — sem dados novos).** Gatilho #1 continua ⏸️ pausado.
+- Pendente (inalterado): decisão do Fabio sobre as três opções da nota de 09-20 — sem resposta desde então, 9 dias desde a última reescalação por push (11-28). Próxima reescalação natural projetada para ~19/12; nenhuma reescalação nova enviada nesta rodada.
+- Issue GitHub criada via `gh api` (REST — `gh issue create` continua indisponível, GraphQL não suportado neste ambiente), caso A (sem-dados): PENDENTE (preenchido após criação nesta mesma rodada).
