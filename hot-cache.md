@@ -1,6 +1,6 @@
 ---
 tipo: hot-cache
-atualizado: 2026-12-08
+atualizado: 2026-12-09
 janela_palavras: 302
 limite: 500
 ---
@@ -91,28 +91,26 @@ durante a rotina do relatório mensal.
 - Obsidian: Templates → `meta/templates/`; anexos → `raw/assets/`; instalar Dataview
 - Vigilância automática via `/schedule` — só faz sentido a partir de out/2027
 
-### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 81x seguidas: 09-18 a 12-07)
+### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 83x seguidas: 09-18 a 12-09)
 
 O `cacador-ofertas` roda em agendamento autônomo diário, mas **`WebFetch` e `curl` direto estão
-sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-08
+sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-09
 (`curl` para `example.com` (controle), KAYAK, Kiwi e Skyscanner → `403 CONNECT tunnel failed` nos quatro,
-inclusive o controle). 82 rodadas seguidas (09-18 a 12-08) com o mesmo resultado.
+inclusive o controle). 83 rodadas seguidas (09-18 a 12-09) com o mesmo resultado.
 Só `WebSearch` funciona para preço, e devolve snippets agregados/cacheados de baixíssima confiança
 (sem data específica confirmada, 1 passageiro, sem bagagem) — **não serve para montar a linha de base
 real de ago–set/2027**.
 Pendência do Fabio (nota de 09-20) segue sem resposta; próxima reescalação natural projetada para perto
 de 19/12 (padrão de ~21 dias desde a última, em 11-28; sem fato novo sobre o bloqueio em si desde 11-07,
-então a 82ª rodada não reescala de novo).
+então a 83ª rodada não reescala de novo).
 
 **Decisão do Fabio pendente desde 09-20** (a) reduzir a frequência do agendamento, (b) montar alerta de
 tarifa nativo (Google Flights/KAYAK, fora deste agente), ou (c) pedir liberação de egress para sites de
 passagem especificamente.
 
-**Pipeline de git:** `HEAD detached` recorreu na 82ª rodada (12-08) — repositório local estava 2 commits
-atrás de `origin/master` ao início da sessão (commits já enviados por rodadas anteriores). Recuperado
-via `git checkout master && git merge --ff-only origin/master`, fast-forward limpo, nenhum commit
-perdido. Terceira ocorrência do sintoma (também em 12-05 e 12-06, ausente em 12-07) — vale revisar o
-agendamento se persistir. Detalhe completo em [[historico-de-precos]], nota de 2026-12-08.
+**Pipeline de git:** repositório local limpo e sincronizado com `origin/master` no início da 83ª rodada
+(12-09) — sem recorrência do sintoma de `HEAD detached` visto em 12-05, 12-06 e 12-08. Detalhe completo
+em [[historico-de-precos]], nota de 2026-12-09.
 
 **Pendência de manutenção — RESOLVIDA em 12-04:** [[historico-de-precos]] tinha passado de 1.487 linhas
 (acima do limite de ~400 linhas do `CLAUDE.md` §2) por causa de 77 entradas diárias quase idênticas.
