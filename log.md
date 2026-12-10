@@ -1324,6 +1324,12 @@ isso — só o extrato dele.
 - Commit desta rodada: `bfc4b8c`.
 
 ## [2026-12-09] ofertas | Caçador de Ofertas — octogésima terceira coleta autônoma agendada (bloqueio confirmado pela 83ª vez)
+## [2026-12-10] ofertas | Caçador de Ofertas — octogésima quarta coleta autônoma agendada (bloqueio confirmado pela 84ª vez)
+
+- `curl` para `example.com` (controle), `kayak.com.br`, `kiwi.com` e `skyscanner.com.br` → `403 connect_rejected` nos quatro, inclusive o controle. Mesmo bloqueio estrutural de rede desde 2026-09-18 (85 dias corridos), sem sinal de melhora.
+- `WebSearch` (3 buscas: GIG-MXP ago-set/2027, CDG-GIG set/2027, abertura de vendas set/2028): nenhuma cotação real dentro da janela ago-set/2027 com GIG, 3 pax e bagagem despachada. Mesma categoria de ruído de agregador já registrada (teasers, médias sem ano, datas de calendário fora da janela-alvo). Sem evidência de abertura de vendas para set/2028.
+- Repositório local encontrado em `HEAD` detached no início da sessão (mesmo commit de `origin/master`); recuperado via `git checkout master && git merge --ff-only origin/master`, fast-forward limpo, nenhum commit perdido — quarta vez que o sintoma aparece (ver também 12-05/12-06/12-08).
+- Atualizadas: [[historico-de-precos]] (nova entrada "octogésima quarta rodada" + `atualizado: 2026-12-10`); `log.md` (esta entrada); `hot-cache.md` (contagem de rodadas).
 
 - `curl` para `example.com` (controle), `kayak.com.br`, `kiwi.com` e `skyscanner.com.br` → `403 connect_rejected` nos quatro, inclusive o controle. Mesmo bloqueio estrutural de rede desde 2026-09-18 (84 dias corridos), sem sinal de melhora.
 - `WebSearch` (3 buscas: GIG-MXP ago-set/2027, CDG-GIG set/2027, abertura de vendas set/2028): nenhuma cotação real dentro da janela ago-set/2027 com GIG, 3 pax e bagagem despachada. Mesma categoria de ruído de agregador já registrada (teasers, médias sem ano, datas de calendário fora da janela-alvo). Sem evidência de abertura de vendas para set/2028.
