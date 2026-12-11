@@ -1353,5 +1353,5 @@ isso — só o extrato dele.
 - Atualizadas: [[historico-de-precos]] (nova entrada "octogésima quinta rodada" + `atualizado: 2026-12-11`); `log.md` (esta entrada); `hot-cache.md` (contagem de rodadas).
 - Veredito: **PASSA (Caso A — sem dados novos).** Gatilho #1 continua ⏸️ pausado.
 - Pendente (inalterado): decisão do Fabio sobre as três opções da nota de 09-20 — sem resposta desde então, 13 dias desde a última reescalação por push (11-28). Próxima reescalação natural projetada para ~19/12; nenhuma reescalação nova enviada nesta rodada.
-- Issue GitHub: ver atualização abaixo.
-- Commit desta rodada: ver atualização abaixo.
+- Issue GitHub criada via `gh api` (REST — `gh issue create` continua indisponível, GraphQL não suportado neste ambiente), caso A (sem-dados): https://github.com/fllemos2/Travelplan-wiki/issues/86
+- Commit desta rodada: `8972c3a`.
