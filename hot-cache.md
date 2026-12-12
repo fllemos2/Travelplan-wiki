@@ -91,26 +91,28 @@ durante a rotina do relatório mensal.
 - Obsidian: Templates → `meta/templates/`; anexos → `raw/assets/`; instalar Dataview
 - Vigilância automática via `/schedule` — só faz sentido a partir de out/2027
 
-### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 85x seguidas: 09-18 a 12-11)
+### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 86x seguidas: 09-18 a 12-12)
 
 O `cacador-ofertas` roda em agendamento autônomo diário, mas **`WebFetch` e `curl` direto estão
-sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-11
+sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-12
 (`curl` para `example.com` (controle), KAYAK, Kiwi e Skyscanner → `403 CONNECT tunnel failed` nos quatro,
-inclusive o controle). 85 rodadas seguidas (09-18 a 12-11) com o mesmo resultado.
+inclusive o controle). 86 rodadas seguidas (09-18 a 12-12) com o mesmo resultado.
 Só `WebSearch` funciona para preço, e devolve snippets agregados/cacheados de baixíssima confiança
 (sem data específica confirmada, 1 passageiro, sem bagagem) — **não serve para montar a linha de base
 real de ago–set/2027**.
 Pendência do Fabio (nota de 09-20) segue sem resposta; próxima reescalação natural projetada para perto
 de 19/12 (padrão de ~21 dias desde a última, em 11-28; sem fato novo sobre o bloqueio em si desde 11-07,
-então a 85ª rodada não reescala de novo).
+então a 86ª rodada não reescala de novo).
 
 **Decisão do Fabio pendente desde 09-20** (a) reduzir a frequência do agendamento, (b) montar alerta de
 tarifa nativo (Google Flights/KAYAK, fora deste agente), ou (c) pedir liberação de egress para sites de
 passagem especificamente.
 
-**Pipeline de git:** repositório local limpo e sincronizado com `origin/master` no início da 85ª rodada
-(12-11) — sem recorrência do sintoma de `HEAD detached` visto em 12-05/12-06/12-08/12-10. Detalhe completo
-em [[historico-de-precos]], nota de 2026-12-11.
+**Pipeline de git:** repositório local encontrado em `HEAD detached` no início da 86ª rodada (12-12),
+2 commits à frente de `origin/master` nunca enviados pela rodada anterior (12-11, issue #86 já existia,
+só faltou o push). Recuperado via `git checkout master && git merge --ff-only` + push — nenhum commit
+perdido. Quinta recorrência do sintoma (ver também 12-05/12-06/12-08/12-10). Detalhe completo em
+[[historico-de-precos]], nota de 2026-12-12.
 
 **Pendência de manutenção — RESOLVIDA em 12-04:** [[historico-de-precos]] tinha passado de 1.487 linhas
 (acima do limite de ~400 linhas do `CLAUDE.md` §2) por causa de 77 entradas diárias quase idênticas.
