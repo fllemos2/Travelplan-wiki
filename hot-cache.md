@@ -1,6 +1,6 @@
 ---
 tipo: hot-cache
-atualizado: 2026-12-10
+atualizado: 2026-12-13
 janela_palavras: 302
 limite: 500
 ---
@@ -91,28 +91,36 @@ durante a rotina do relatório mensal.
 - Obsidian: Templates → `meta/templates/`; anexos → `raw/assets/`; instalar Dataview
 - Vigilância automática via `/schedule` — só faz sentido a partir de out/2027
 
-### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 86x seguidas: 09-18 a 12-12)
+### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 87x seguidas: 09-18 a 12-13)
 
 O `cacador-ofertas` roda em agendamento autônomo diário, mas **`WebFetch` e `curl` direto estão
-sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-12
-(`curl` para `example.com` (controle), KAYAK, Kiwi e Skyscanner → `403 CONNECT tunnel failed` nos quatro,
-inclusive o controle). 86 rodadas seguidas (09-18 a 12-12) com o mesmo resultado.
+sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-13
+(`curl` para `example.com` (controle), KAYAK, Kiwi e Skyscanner → `403 connect_rejected` nos quatro,
+inclusive o controle). 87 rodadas seguidas (09-18 a 12-13) com o mesmo resultado.
 Só `WebSearch` funciona para preço, e devolve snippets agregados/cacheados de baixíssima confiança
 (sem data específica confirmada, 1 passageiro, sem bagagem) — **não serve para montar a linha de base
 real de ago–set/2027**.
+
+**🆕 Causa raiz diagnosticada em 12-13:** o ambiente "Default" desta sessão roda com rede `limited` e
+**zero hosts liberados** — não é um bloqueio ad-hoc por site, é a política de rede do ambiente. Tentei
+corrigir propondo um ambiente pessoal para este repositório com os hosts de Kayak/Kiwi/Skyscanner/Google
+Flights liberados (`get_environment` + `create_environment`), mas a mudança **foi recusada automaticamente**
+porque rodada agendada não tem humano presente para aprovar. **Ação concreta que destrava:** o Fabio rodar
+esta rotina manualmente ("Run now") e aprovar a liberação de rede quando solicitado — ou liberar os hosts
+direto no menu do ambiente (barra de título da sessão → Edit → Network access → Allowed domains).
+Isso é mais específico que o pedido genérico de 09-20 (opção "c" abaixo) — agora há um caminho exato.
+
 Pendência do Fabio (nota de 09-20) segue sem resposta; próxima reescalação natural projetada para perto
-de 19/12 (padrão de ~21 dias desde a última, em 11-28; sem fato novo sobre o bloqueio em si desde 11-07,
-então a 86ª rodada não reescala de novo).
+de 19/12 (padrão de ~21 dias desde a última, em 11-28).
 
 **Decisão do Fabio pendente desde 09-20** (a) reduzir a frequência do agendamento, (b) montar alerta de
 tarifa nativo (Google Flights/KAYAK, fora deste agente), ou (c) pedir liberação de egress para sites de
-passagem especificamente.
+passagem especificamente — **opção (c) agora tem um caminho técnico concreto, ver acima**.
 
-**Pipeline de git:** repositório local encontrado em `HEAD detached` no início da 86ª rodada (12-12),
-2 commits à frente de `origin/master` nunca enviados pela rodada anterior (12-11, issue #86 já existia,
-só faltou o push). Recuperado via `git checkout master && git merge --ff-only` + push — nenhum commit
-perdido. Quinta recorrência do sintoma (ver também 12-05/12-06/12-08/12-10). Detalhe completo em
-[[historico-de-precos]], nota de 2026-12-12.
+**Pipeline de git:** repositório local encontrado em `HEAD detached` no início da 87ª rodada (12-13),
+4 commits atrás de `origin/master` (rodadas anteriores já enviadas). Recuperado via `git fetch` +
+`git checkout master && git merge --ff-only origin/master` — fast-forward limpo, nenhum commit perdido.
+Detalhe completo em [[historico-de-precos]], nota de 2026-12-13.
 
 **Pendência de manutenção — RESOLVIDA em 12-04:** [[historico-de-precos]] tinha passado de 1.487 linhas
 (acima do limite de ~400 linhas do `CLAUDE.md` §2) por causa de 77 entradas diárias quase idênticas.
