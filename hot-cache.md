@@ -1,6 +1,6 @@
 ---
 tipo: hot-cache
-atualizado: 2026-12-13
+atualizado: 2026-12-14
 janela_palavras: 302
 limite: 500
 ---
@@ -91,12 +91,12 @@ durante a rotina do relatório mensal.
 - Obsidian: Templates → `meta/templates/`; anexos → `raw/assets/`; instalar Dataview
 - Vigilância automática via `/schedule` — só faz sentido a partir de out/2027
 
-### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 87x seguidas: 09-18 a 12-13)
+### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 88x seguidas: 09-18 a 12-14)
 
 O `cacador-ofertas` roda em agendamento autônomo diário, mas **`WebFetch` e `curl` direto estão
 sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-13
 (`curl` para `example.com` (controle), KAYAK, Kiwi e Skyscanner → `403 connect_rejected` nos quatro,
-inclusive o controle). 87 rodadas seguidas (09-18 a 12-13) com o mesmo resultado.
+inclusive o controle). 88 rodadas seguidas (09-18 a 12-14) com o mesmo resultado.
 Só `WebSearch` funciona para preço, e devolve snippets agregados/cacheados de baixíssima confiança
 (sem data específica confirmada, 1 passageiro, sem bagagem) — **não serve para montar a linha de base
 real de ago–set/2027**.
