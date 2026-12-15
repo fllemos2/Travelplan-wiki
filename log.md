@@ -1412,4 +1412,4 @@ isso — só o extrato dele.
 - Lacuna declarada (repetida pela quarta vez, ainda sem solução): o cofre não registra quanto já foi efetivamente guardado desde set/2026 — só o valor planejado (R$ 6.000 projetados em 3 meses completos, rotulado como não confirmado).
 - Itens Livelo vencidos desde 30/09/2026: 76 dias de atraso, sem resposta.
 - Artifact publicado: https://claude.ai/artifact/QdHChLBi2Fc2D79kG99vLd — "Sonho Lemos — Setembro/2028" (favicon `plane`).
-- E-mail enviado para fabiodelimalemos@gmail.com: ver resultado abaixo.
+- E-mail enviado com sucesso para fabiodelimalemos@gmail.com via `mcp__Gmail__send_message` (message id `1a2799da24df9ede`).
