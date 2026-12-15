@@ -2,7 +2,7 @@
 
 Catálogo de tudo que existe no cofre. Atualizado a cada ingest. Primeira parada de toda query.
 
-**Estado:** 7 fontes · 32 páginas · 6 funcionários · atualizado em 2026-11-15
+**Estado:** 7 fontes · 33 páginas · 6 funcionários · atualizado em 2026-12-15
 **Domínio:** Agência de Viagem Particular — viabilizar a viagem de família dos Lemos
 **🎯 A viagem:** Itália · Suíça · Disneyland Paris — **set/2028** · **16 dias** (revisado 13/09) — ~R$ 59.400
 
@@ -76,6 +76,7 @@ Catálogo de tudo que existe no cofre. Atualizado a cada ingest. Primeira parada
 - [[wiki/consultas/relatorio-mensal-2026-09|Relatório Mensal — Setembro/2026]] — primeiro relatório visual do concierge, com fotos reais de Lauterbrunnen, Zermatt e Langhe. `2026-09-13`
 - [[wiki/consultas/relatorio-mensal-2026-10|Relatório Mensal — Outubro/2026]] — a decisão Zermatt/Piemonte celebrada como resolvida; nova decisão pendente é sobre a vigilância de preços bloqueada; dois itens Livelo vencidos desde 30/09 sinalizados. `2026-10-15`
 - [[wiki/consultas/relatorio-mensal-2026-11|Relatório Mensal — Novembro/2026]] — a decisão pendente segue sendo a vigilância de preços (58 rodadas bloqueadas, 56 dias sem resposta), agora com recomendação do concierge pela cadência semanal; itens Livelo seguem vencidos (46 dias); lacuna declarada de poupança real não registrada. `2026-11-15`
+- [[wiki/consultas/relatorio-mensal-2026-12|Relatório Mensal — Dezembro/2026]] — decisão da vigilância de preços agora com caminho técnico concreto (diagnóstico de 13/12: rede do ambiente sem hosts liberados); 89 rodadas bloqueadas, 86 dias sem resposta; itens Livelo vencidos há 76 dias; lacuna de poupança real segue sem registro. `2026-12-15`
 
 ---
 

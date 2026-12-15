@@ -1401,3 +1401,15 @@ isso — só o extrato dele.
 - Pendente (inalterado): decisão do Fabio sobre as três opções da nota de 09-20 — sem resposta desde então, 17 dias desde a última reescalação por push (11-28). Próxima reescalação natural projetada para ~19/12 (ainda não vencida); nenhuma reescalação nova enviada nesta rodada.
 - Issue GitHub criada via `gh api` (REST — `gh issue create` continua indisponível, GraphQL não suportado neste ambiente), caso A (sem-dados): https://github.com/fllemos2/Travelplan-wiki/issues/90
 - Commit desta rodada: `1b2eb03`.
+
+## [2026-12-15] autonomo-concierge | Relatório mensal — Dezembro/2026
+
+- Fonte: leitura completa do cofre (`CLAUDE.md`, `index.md`, `hot-cache.md`, [[o-sonho]], [[plano-de-viabilidade]], [[estrategia-livelo]], [[destinos/paris]], [[rota-mestra]], [[onde-exatamente]], [[checklist-prazos]], últimas 10 entradas do log) antes de escrever qualquer coisa, conforme rotina do `concierge-visual`.
+- Criadas: [[wiki/consultas/relatorio-mensal-2026-12]].
+- Atualizadas: `index.md` (entrada nova + contagem de páginas, 32→33).
+- Decisão de destino: confirmado de novo que não há nenhuma em aberto — fechada desde 13/09/2026. A decisão em destaque continua sendo a política de vigilância de preços (89 rodadas bloqueadas, 86 dias sem resposta desde 20/09), agora com a opção "liberar egress" carregando um caminho técnico concreto (diagnóstico de causa raiz de 13/12, já no [[historico-de-precos]]: rede do ambiente em modo `limited`, zero hosts liberados — só destrava com humano presente aprovando a liberação).
+- Imagens: nenhuma nova. Testado nesta sessão com `curl` direto para `upload.wikimedia.org`, `images.pexels.com` e `example.com` (controle) — os três devolveram `403 connect_rejected`, confirmando que o bloqueio é política de rede do ambiente (mesmo tipo já registrado em [[historico-de-precos]]). Reaproveitadas as três fotos já existentes em `raw/assets/` (lauterbrunnen-vale-01.jpg, zermatt-matterhorn-01.jpg, piemonte-langhe-vinhedos-01.jpg).
+- Lacuna declarada (repetida pela quarta vez, ainda sem solução): o cofre não registra quanto já foi efetivamente guardado desde set/2026 — só o valor planejado (R$ 6.000 projetados em 3 meses completos, rotulado como não confirmado).
+- Itens Livelo vencidos desde 30/09/2026: 76 dias de atraso, sem resposta.
+- Artifact publicado: https://claude.ai/artifact/QdHChLBi2Fc2D79kG99vLd — "Sonho Lemos — Setembro/2028" (favicon `plane`).
+- E-mail enviado para fabiodelimalemos@gmail.com: ver resultado abaixo.
