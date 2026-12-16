@@ -1413,3 +1413,16 @@ isso — só o extrato dele.
 - Itens Livelo vencidos desde 30/09/2026: 76 dias de atraso, sem resposta.
 - Artifact publicado: https://claude.ai/artifact/QdHChLBi2Fc2D79kG99vLd — "Sonho Lemos — Setembro/2028" (favicon `plane`).
 - E-mail enviado com sucesso para fabiodelimalemos@gmail.com via `mcp__Gmail__send_message` (message id `1a2799da24df9ede`).
+
+## [2026-12-16] ofertas | Caçador de Ofertas — nonagésima coleta autônoma agendada (bloqueio confirmado pela 90ª vez)
+
+- Nonagésima execução autônoma agendada seguida (09-18 a 12-16), sem o Fabio no circuito. Git limpo: `HEAD` já em `master`, sincronizado com `origin/master`.
+- `curl` direto via `Bash` para `example.com` (controle), `www.kayak.com.br`, `www.kiwi.com`, `www.skyscanner.com.br` e `www.google.com` → `403 connect_rejected` em todos, inclusive o controle. `WebFetch` direto para KAYAK → `ENOTFOUND` (host fora dos domínios permitidos da sessão). Lido `/root/.ccr/README.md`: confirma que é bloqueio de política (403), não se deve testar mais hosts nem tentar de novo. Mesmo diagnóstico estrutural de rede desde 09-18 (91 dias corridos) — não há host liberado neste ambiente "Default".
+- `WebSearch` (3 buscas: GIG-MXP ago-set/2027, CDG-GIG set/2027, abertura de vendas LATAM/TAP/ITA set/2028): nenhuma trouxe cotação real dentro de ago-set/**2027** com origem GIG, 3 passageiros e bagagem despachada. Achados repetem a mesma categoria de baixa confiança de sempre — teasers "a partir de" sem data, médias mensais sem ano (Kayak de novo contradiz Momondo sobre se setembro é caro ou barato em GIG-MXP), cotações de 1 passageiro, datas de calendário do ano-base 2026. Busca sobre set/2028 não encontrou nenhum anúncio de abertura de venda de LATAM, TAP ou ITA Airways.
+- **Manutenção de arquivo:** [[historico-de-precos]] tinha uma rodada de 12-15 gravada duas vezes por engano (bloco duplicado) — removida a cópia extra, nenhum dado de preço perdido.
+- Nenhum dado de setembro/2028 confirmado. **Sem alerta de janela aberta.**
+- Nenhum preço com confiança suficiente abaixo do teto de referência R$ 4.457/pessoa.
+- Atualizadas: [[historico-de-precos]] (nova entrada da 90ª rodada + remoção de duplicata + linha de base por rota atualizada para 90 rodadas), `hot-cache.md`.
+- Veredito: **PASSA (Caso A — sem dados novos)**. Gatilho #1 continua ⏸️ pausado.
+- Issue GitHub: ver próxima entrada de log para o link, criada via `gh api` (REST) — `gh issue create` (porcelain) indisponível nesta sessão por bloqueio de GraphQL.
+- Pendente: recomendação de 09-20 (reduzir frequência / alerta nativo / liberar egress) segue sem decisão do Fabio — **91 dias corridos de bloqueio estrutural**, próxima reescalação natural projetada para ~19/12 (ainda não vencida).

@@ -1,6 +1,6 @@
 ---
 tipo: hot-cache
-atualizado: 2026-12-15
+atualizado: 2026-12-16
 janela_palavras: 302
 limite: 500
 ---
@@ -92,20 +92,21 @@ durante a rotina do relatório mensal.
 - Obsidian: Templates → `meta/templates/`; anexos → `raw/assets/`; instalar Dataview
 - Vigilância automática via `/schedule` — só faz sentido a partir de out/2027
 
-### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 89x seguidas: 09-18 a 12-15)
+### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 90x seguidas: 09-18 a 12-16)
 
 O `cacador-ofertas` roda em agendamento autônomo diário, mas **`WebFetch` e `curl` direto estão
-sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-15
+sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-16
 (`curl` para `example.com` (controle), KAYAK, Kiwi, Skyscanner e Google → `403 connect_rejected` em
-todos, inclusive o controle). 89 rodadas seguidas (09-18 a 12-15) com o mesmo resultado.
+todos, inclusive o controle; `WebFetch` direto para KAYAK → `ENOTFOUND`, host fora dos domínios
+permitidos da sessão). 90 rodadas seguidas (09-18 a 12-16) com o mesmo resultado.
 Só `WebSearch` funciona para preço, e devolve snippets agregados/cacheados de baixíssima confiança
 (sem data específica confirmada, 1 passageiro, sem bagagem) — **não serve para montar a linha de base
 real de ago–set/2027**.
 
-**🆕 Manutenção 12-15:** [[historico-de-precos]] tinha voltado a passar de ~400 linhas (572) por causa
-de 11 entradas diárias quase idênticas desde a compactação de 12-04. Repeti a compactação (rodadas
-78ª–88ª, 12-04 a 12-14, viraram um único bloco consolidado) sem perder dado de preço — arquivo caiu
-para 513 linhas. Se a entrada diária continuar crescendo em prosa, repetir a cada ~10 rodadas.
+**🆕 Manutenção 12-16:** [[historico-de-precos]] tinha uma entrada de 12-15 gravada duas vezes por
+engano (bloco duplicado, provável bug da rodada anterior). Removida a cópia extra; nenhum dado de
+preço foi perdido. Arquivo segue por volta de 520 linhas — se voltar a crescer rápido, compactar de
+novo a cada ~10 rodadas, como em 12-04 e 12-15.
 
 **🆕 Causa raiz diagnosticada em 12-13:** o ambiente "Default" desta sessão roda com rede `limited` e
 **zero hosts liberados** — não é um bloqueio ad-hoc por site, é a política de rede do ambiente. Tentei
@@ -117,7 +118,7 @@ direto no menu do ambiente (barra de título da sessão → Edit → Network acc
 Isso é mais específico que o pedido genérico de 09-20 (opção "c" abaixo) — agora há um caminho exato.
 
 Pendência do Fabio (nota de 09-20) segue sem resposta; próxima reescalação natural projetada para perto
-de 19/12 (padrão de ~21 dias desde a última, em 11-28) — ainda não vencida em 12-15.
+de 19/12 (padrão de ~21 dias desde a última, em 11-28) — ainda não vencida em 12-16 (faltam ~3 dias).
 
 **Decisão do Fabio pendente desde 09-20** (a) reduzir a frequência do agendamento, (b) montar alerta de
 tarifa nativo (Google Flights/KAYAK, fora deste agente), ou (c) pedir liberação de egress para sites de
