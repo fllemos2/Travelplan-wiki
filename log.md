@@ -1426,3 +1426,7 @@ isso — só o extrato dele.
 - Veredito: **PASSA (Caso A — sem dados novos)**. Gatilho #1 continua ⏸️ pausado.
 - Issue GitHub: ver próxima entrada de log para o link, criada via `gh api` (REST) — `gh issue create` (porcelain) indisponível nesta sessão por bloqueio de GraphQL.
 - Pendente: recomendação de 09-20 (reduzir frequência / alerta nativo / liberar egress) segue sem decisão do Fabio — **91 dias corridos de bloqueio estrutural**, próxima reescalação natural projetada para ~19/12 (ainda não vencida).
+
+## [2026-12-16] log | Registra URL da issue #91
+
+Issue da nonagésima coleta autônoma: https://github.com/fllemos2/Travelplan-wiki/issues/91 (caso A, sem-dados).
