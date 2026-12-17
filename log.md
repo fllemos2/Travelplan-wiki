@@ -1430,3 +1430,12 @@ isso — só o extrato dele.
 ## [2026-12-16] log | Registra URL da issue #91
 
 Issue da nonagésima coleta autônoma: https://github.com/fllemos2/Travelplan-wiki/issues/91 (caso A, sem-dados).
+
+## [2026-12-17] ofertas | Caçador de Ofertas — nonagésima primeira coleta autônoma agendada (bloqueio confirmado pela 91ª vez)
+
+- `curl` direto para `example.com` (controle), `www.kayak.com.br` e `www.kiwi.com` → `403 connect_rejected` nos três, inclusive o controle. `WebFetch` direto para KAYAK e Google Flights → `ENOTFOUND`. Mesmo bloqueio estrutural de rede desde 2026-09-18 (92 dias corridos). Git limpo e sincronizado com `origin/master` no início da sessão — sem recorrência do sintoma de `HEAD` detached.
+- `WebSearch` (2 buscas: GIG-MXP ago-set/2027, CDG-GIG set/2027): nenhuma trouxe cotação real dentro da janela ago-set/2027 com GIG, 3 pax e bagagem despachada. Mesma categoria de ruído de agregador já registrada (teasers sem data, faixas de referência de 2026, afirmações sintéticas sobre "mês mais barato" sem ano confirmado).
+- Atualizadas: [[historico-de-precos]] (nova entrada "nonagésima primeira rodada" + `atualizado: 2026-12-17`); `log.md` (esta entrada); `hot-cache.md` (contagem de rodadas).
+- Veredito: **PASSA (Caso A — sem dados novos).** Gatilho #1 continua ⏸️ pausado.
+- Pendente (inalterado): decisão do Fabio sobre as três opções da nota de 09-20 — sem resposta desde então, 18 dias desde a última reescalação por push (11-28). Próxima reescalação natural projetada para ~19/12 (ainda não vencida, faltam 2 dias); nenhuma reescalação nova enviada nesta rodada.
+- Issue GitHub criada via `gh api` (REST — `gh issue create` porcelain continua indisponível, GraphQL não suportado neste ambiente), caso A (sem-dados): [pendente — ver próxima entrada de log para o link].
