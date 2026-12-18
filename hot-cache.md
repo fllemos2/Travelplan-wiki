@@ -1,6 +1,6 @@
 ---
 tipo: hot-cache
-atualizado: 2026-12-16
+atualizado: 2026-12-18
 janela_palavras: 302
 limite: 500
 ---
@@ -92,16 +92,19 @@ durante a rotina do relatório mensal.
 - Obsidian: Templates → `meta/templates/`; anexos → `raw/assets/`; instalar Dataview
 - Vigilância automática via `/schedule` — só faz sentido a partir de out/2027
 
-### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 91x seguidas: 09-18 a 12-17)
+### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 92x seguidas: 09-18 a 12-18)
 
 O `cacador-ofertas` roda em agendamento autônomo diário, mas **`WebFetch` e `curl` direto estão
-sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-17
-(`curl` para `example.com` (controle), KAYAK e Kiwi → `403 connect_rejected` em todos, inclusive o
-controle; `WebFetch` direto para KAYAK e Google Flights → `ENOTFOUND`, hosts fora dos domínios
-permitidos da sessão). 91 rodadas seguidas (09-18 a 12-17) com o mesmo resultado.
+sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-18
+(`curl` para `example.com` (controle), KAYAK, Kiwi, Skyscanner e Google → `403 connect_rejected` em
+todos, inclusive o controle). 92 rodadas seguidas (09-18 a 12-18) com o mesmo resultado.
 Só `WebSearch` funciona para preço, e devolve snippets agregados/cacheados de baixíssima confiança
 (sem data específica confirmada, 1 passageiro, sem bagagem) — **não serve para montar a linha de base
 real de ago–set/2027**.
+
+**🆕 Achado lateral 12-18:** ITA Airways historicamente abre vendas do verão europeu com ~6 meses de
+antecedência (não 330 dias, confirmado via 09-18→28/11/2024 para o verão 2025) — reforça que set/2028
+não deveria estar à venda ainda nem pelo padrão mais otimista de qualquer companhia.
 
 **🆕 Manutenção 12-16:** [[historico-de-precos]] tinha uma entrada de 12-15 gravada duas vezes por
 engano (bloco duplicado, provável bug da rodada anterior). Removida a cópia extra; nenhum dado de
@@ -118,7 +121,7 @@ direto no menu do ambiente (barra de título da sessão → Edit → Network acc
 Isso é mais específico que o pedido genérico de 09-20 (opção "c" abaixo) — agora há um caminho exato.
 
 Pendência do Fabio (nota de 09-20) segue sem resposta; próxima reescalação natural projetada para perto
-de 19/12 (padrão de ~21 dias desde a última, em 11-28) — ainda não vencida em 12-16 (faltam ~3 dias).
+de 19/12 (padrão de ~21 dias desde a última, em 11-28) — ainda não vencida em 12-18 (falta ~1 dia).
 
 **Decisão do Fabio pendente desde 09-20** (a) reduzir a frequência do agendamento, (b) montar alerta de
 tarifa nativo (Google Flights/KAYAK, fora deste agente), ou (c) pedir liberação de egress para sites de

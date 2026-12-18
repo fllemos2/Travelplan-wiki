@@ -1440,3 +1440,15 @@ Issue da nonagésima coleta autônoma: https://github.com/fllemos2/Travelplan-wi
 - Pendente (inalterado): decisão do Fabio sobre as três opções da nota de 09-20 — sem resposta desde então, 18 dias desde a última reescalação por push (11-28). Próxima reescalação natural projetada para ~19/12 (ainda não vencida, faltam 2 dias); nenhuma reescalação nova enviada nesta rodada.
 - Issue GitHub criada via `gh api` (REST — `gh issue create` porcelain continua indisponível, GraphQL não suportado neste ambiente), caso A (sem-dados): https://github.com/fllemos2/Travelplan-wiki/issues/92
 - Commit desta rodada: `0837920`.
+
+## [2026-12-18] ofertas | Caçador de Ofertas — nonagésima segunda coleta autônoma agendada (bloqueio confirmado pela 92ª vez)
+
+- `curl` direto para `example.com` (controle), `www.kayak.com.br`, `www.kiwi.com`, `www.skyscanner.com.br` e `www.google.com` → `403 connect_rejected` em todos, inclusive o controle. Mesmo bloqueio estrutural de rede desde 2026-09-18 (93 dias corridos). Causa e caminho de correção (liberar hosts no ambiente, aprovação humana necessária, diagnosticado em 12-13) seguem sem ação do Fabio.
+- Repositório local encontrado em `HEAD` detached no início da sessão (mesmo commit de `origin/master`, sem divergência). Recuperado via `git checkout master && git merge --ff-only origin/master`, fast-forward limpo, nenhum commit perdido. Sétima recorrência do sintoma.
+- `WebSearch` (3 buscas: GIG-MXP ago-set/2027, CDG-GIG set/2027, abertura de vendas LATAM/TAP/ITA set/2028): nenhuma trouxe cotação real dentro da janela ago-set/2027 com GIG, 3 pax e bagagem despachada. Mesma categoria de ruído de agregador já registrada (teasers sem data, médias mensais sem ano confirmado, cotações de 1 passageiro). Achado lateral novo: ITA Airways historicamente abre vendas do verão europeu ~6 meses antes da temporada (não 330 dias), reforçando que set/2028 não deveria estar à venda ainda. Sem evidência de abertura de vendas para set/2028.
+- Labels do GitHub ("sem-dados", "oferta", "urgente", "janela-aberta") confirmados/recriados sem erro no início da sessão.
+- Atualizadas: [[historico-de-precos]] (nova entrada "nonagésima segunda rodada" + `atualizado: 2026-12-18`); `log.md` (esta entrada); `hot-cache.md` (contagem de rodadas).
+- Veredito: **PASSA (Caso A — sem dados novos).** Gatilho #1 continua ⏸️ pausado.
+- Pendente (inalterado): decisão do Fabio sobre as três opções da nota de 09-20 — sem resposta desde então, 19 dias desde a última reescalação por push (11-28). Próxima reescalação natural projetada para ~19/12 (ainda não vencida, falta 1 dia); nenhuma reescalação nova enviada nesta rodada — ainda não é hoje.
+- Issue GitHub criada via `gh api` (REST — `gh issue create` porcelain continua indisponível, GraphQL não suportado neste ambiente), caso A (sem-dados): https://github.com/fllemos2/Travelplan-wiki/issues/93
+- Commit desta rodada: (ver próxima entrada de log para o hash, registrado após o push).
