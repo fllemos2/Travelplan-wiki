@@ -1451,4 +1451,4 @@ Issue da nonagésima coleta autônoma: https://github.com/fllemos2/Travelplan-wi
 - Veredito: **PASSA (Caso A — sem dados novos).** Gatilho #1 continua ⏸️ pausado.
 - Pendente (inalterado): decisão do Fabio sobre as três opções da nota de 09-20 — sem resposta desde então, 19 dias desde a última reescalação por push (11-28). Próxima reescalação natural projetada para ~19/12 (ainda não vencida, falta 1 dia); nenhuma reescalação nova enviada nesta rodada — ainda não é hoje.
 - Issue GitHub criada via `gh api` (REST — `gh issue create` porcelain continua indisponível, GraphQL não suportado neste ambiente), caso A (sem-dados): https://github.com/fllemos2/Travelplan-wiki/issues/93
-- Commit desta rodada: (ver próxima entrada de log para o hash, registrado após o push).
+- Commit desta rodada: `6a8794a`.
