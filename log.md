@@ -1452,3 +1452,13 @@ Issue da nonagésima coleta autônoma: https://github.com/fllemos2/Travelplan-wi
 - Pendente (inalterado): decisão do Fabio sobre as três opções da nota de 09-20 — sem resposta desde então, 19 dias desde a última reescalação por push (11-28). Próxima reescalação natural projetada para ~19/12 (ainda não vencida, falta 1 dia); nenhuma reescalação nova enviada nesta rodada — ainda não é hoje.
 - Issue GitHub criada via `gh api` (REST — `gh issue create` porcelain continua indisponível, GraphQL não suportado neste ambiente), caso A (sem-dados): https://github.com/fllemos2/Travelplan-wiki/issues/93
 - Commit desta rodada: `6a8794a`.
+
+## [2026-12-19] ofertas | Caçador de Ofertas — nonagésima terceira coleta autônoma agendada (bloqueio confirmado pela 93ª vez)
+
+- `curl` direto para `example.com` (controle), `www.kayak.com.br`, `www.kiwi.com`, `www.skyscanner.com.br` e `www.google.com` → `403 connect_rejected` em todos, inclusive o controle. `WebFetch`/`Hopper API`/`Kiwi API` não tentados via `curl` adicional, por instrução do `/root/.ccr/README.md` de não repetir testes de host já negados por política. Mesmo bloqueio estrutural de rede desde 2026-09-18 (94 dias corridos). Git limpo e sincronizado com `origin/master` no início da sessão.
+- `WebSearch` (3 buscas: GIG-MXP ago-set/2027, CDG-GIG set/2027, abertura de vendas LATAM/TAP/ITA set/2028): nenhuma trouxe cotação real dentro da janela ago-set/2027 com GIG, 3 pax e bagagem despachada. Mesma categoria de ruído de agregador já registrada (teasers sem data, faixas típicas sem ano, contradição Kayak×Momondo sobre se setembro é caro ou barato). Sem evidência de abertura de vendas para set/2028.
+- Labels do GitHub ("sem-dados", "oferta", "urgente", "janela-aberta") confirmados sem erro no início da sessão.
+- Atualizadas: [[historico-de-precos]] (nova entrada "nonagésima terceira rodada" + `atualizado: 2026-12-19`); `log.md` (esta entrada); `hot-cache.md` (contagem de rodadas).
+- Veredito: **PASSA (Caso A — sem dados novos).** Gatilho #1 continua ⏸️ pausado.
+- Pendente: decisão do Fabio sobre as três opções da nota de 09-20 (reduzir frequência / alerta nativo / liberar egress) segue sem resposta — **a reescalação projetada para ~19/12 vence hoje**, 21 dias desde a última reescalação por push (11-28). Nenhuma ação nova possível além de registrar o vencimento nesta entrada: a decisão depende só do Fabio.
+- Issue GitHub: ver próxima entrada de log para o link e o hash do commit desta rodada.
