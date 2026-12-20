@@ -1463,3 +1463,12 @@ Issue da nonagésima coleta autônoma: https://github.com/fllemos2/Travelplan-wi
 - Pendente: decisão do Fabio sobre as três opções da nota de 09-20 (reduzir frequência / alerta nativo / liberar egress) segue sem resposta — **a reescalação projetada para ~19/12 vence hoje**, 21 dias desde a última reescalação por push (11-28). Nenhuma ação nova possível além de registrar o vencimento nesta entrada: a decisão depende só do Fabio.
 - Issue GitHub criada via `gh api` (REST — `gh issue create` porcelain continua indisponível, GraphQL não suportado neste ambiente), caso A (sem-dados): https://github.com/fllemos2/Travelplan-wiki/issues/94
 - Commit desta rodada: `b920e73`.
+
+## [2026-12-20] ofertas | Caçador de Ofertas — nonagésima quarta coleta autônoma agendada (bloqueio confirmado pela 94ª vez)
+
+- `curl` direto para `example.com` (controle), `www.kayak.com.br`, `www.kiwi.com`, `www.skyscanner.com.br` e `www.google.com` → `403 connect_rejected` em todos, inclusive o controle. Mesmo bloqueio estrutural de rede desde 2026-09-18 (95 dias corridos). Git limpo e sincronizado com `origin/master` no início da sessão (sem recorrência de `HEAD` detached desta vez).
+- `WebSearch` (3 buscas: GIG-MXP ago-set/2027, CDG-GIG set/2027, abertura de vendas LATAM/TAP/ITA set/2028): nenhuma trouxe cotação real dentro da janela ago-set/2027 com GIG, 3 pax e bagagem despachada. Mesma categoria de ruído de agregador já registrada (teasers sem data, faixas típicas sem ano, mínimo recente sem data de calendário). Achado lateral sem relevância: participação societária Lufthansa/ITA Airways (90%/10%) com prazo até 2028 — não é sobre venda de passagens. Sem evidência de abertura de vendas para set/2028.
+- Labels do GitHub ("sem-dados", "oferta", "urgente", "janela-aberta") confirmados sem erro no início da sessão.
+- Atualizadas: [[historico-de-precos]] (nova entrada "nonagésima quarta rodada" + `atualizado: 2026-12-20`); `log.md` (esta entrada); `hot-cache.md` (contagem de rodadas).
+- Veredito: **PASSA (Caso A — sem dados novos).** Gatilho #1 continua ⏸️ pausado.
+- Pendente: decisão do Fabio sobre as três opções da nota de 09-20 (reduzir frequência / alerta nativo / liberar egress) segue sem resposta. A reescalação projetada para ~19/12 venceu ontem sem fato novo; próxima reescalação natural projetada para ~09–10/01/2027 (padrão de ~21 dias desde 11-28). **95 dias corridos de bloqueio é o próprio fato que sustenta uma nova reescalação por push** — avaliar no fechamento desta rodada.

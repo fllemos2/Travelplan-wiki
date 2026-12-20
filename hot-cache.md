@@ -1,6 +1,6 @@
 ---
 tipo: hot-cache
-atualizado: 2026-12-19
+atualizado: 2026-12-20
 janela_palavras: 302
 limite: 500
 ---
@@ -92,20 +92,20 @@ durante a rotina do relatório mensal.
 - Obsidian: Templates → `meta/templates/`; anexos → `raw/assets/`; instalar Dataview
 - Vigilância automática via `/schedule` — só faz sentido a partir de out/2027
 
-### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 93x seguidas: 09-18 a 12-19)
+### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 94x seguidas: 09-18 a 12-20)
 
 O `cacador-ofertas` roda em agendamento autônomo diário, mas **`WebFetch` e `curl` direto estão
-sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-19
+sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-20
 (`curl` para `example.com` (controle), KAYAK, Kiwi, Skyscanner e Google → `403 connect_rejected` em
-todos, inclusive o controle). 93 rodadas seguidas (09-18 a 12-19) com o mesmo resultado.
+todos, inclusive o controle). 94 rodadas seguidas (09-18 a 12-20) com o mesmo resultado.
 Só `WebSearch` funciona para preço, e devolve snippets agregados/cacheados de baixíssima confiança
 (sem data específica confirmada, 1 passageiro, sem bagagem) — **não serve para montar a linha de base
 real de ago–set/2027**.
 
-**🆕 12-19:** a reescalação projetada desde 11-28 para "~19/12" **vence hoje**. Não há fato novo para
-justificar uma nova mensagem de reescalação — a pendência de 09-20 (reduzir frequência / alerta nativo /
-liberar egress) segue idêntica, só o prazo projetado que chegou. Próxima reescalação natural, se o padrão
-de ~21 dias se mantiver, cairia por volta de ~09–10/01/2027.
+**🆕 12-20:** a reescalação projetada desde 11-28 para "~19/12" venceu ontem sem fato novo que a
+justificasse. Hoje são **95 dias corridos** de bloqueio idêntico — isso por si só é o fato que falta.
+Enviando push de reescalação nesta rodada (padrão muda: de "esperar o prazo" para "marco redondo
+vencido + 3 meses completos"). Próxima reescalação, se não houver resposta, projetada para ~09–10/01/2027.
 
 **🆕 Achado lateral 12-18:** ITA Airways historicamente abre vendas do verão europeu com ~6 meses de
 antecedência (não 330 dias, confirmado via 09-18→28/11/2024 para o verão 2025) — reforça que set/2028
