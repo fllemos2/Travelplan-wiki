@@ -1472,3 +1472,5 @@ Issue da nonagésima coleta autônoma: https://github.com/fllemos2/Travelplan-wi
 - Atualizadas: [[historico-de-precos]] (nova entrada "nonagésima quarta rodada" + `atualizado: 2026-12-20`); `log.md` (esta entrada); `hot-cache.md` (contagem de rodadas).
 - Veredito: **PASSA (Caso A — sem dados novos).** Gatilho #1 continua ⏸️ pausado.
 - Pendente: decisão do Fabio sobre as três opções da nota de 09-20 (reduzir frequência / alerta nativo / liberar egress) segue sem resposta. A reescalação projetada para ~19/12 venceu ontem sem fato novo; próxima reescalação natural projetada para ~09–10/01/2027 (padrão de ~21 dias desde 11-28). **95 dias corridos de bloqueio é o próprio fato que sustenta uma nova reescalação por push** — avaliar no fechamento desta rodada.
+- Issue GitHub criada via `gh api` (REST — `gh issue create` porcelain continua indisponível, GraphQL não suportado neste ambiente), caso A (sem-dados): https://github.com/fllemos2/Travelplan-wiki/issues/95
+- Commit desta rodada: `d788f82`.
