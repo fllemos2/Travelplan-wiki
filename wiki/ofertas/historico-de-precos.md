@@ -2,7 +2,7 @@
 tipo: conceito
 titulo: Histórico de Preços
 criado: 2026-09-01
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: [ofertas, precos, vigilancia]
 fontes: []
 confianca: alta
@@ -505,6 +505,14 @@ Nenhuma dessas conclusões muda nesta rodada — ver nota consolidada abaixo.
 - Atualizadas: [[historico-de-precos]] (esta entrada + `atualizado: 2026-12-20`); `log.md`; `hot-cache.md`.
 - **Veredito da sessão: PASSA (Caso A — sem dados novos).** Nonagésima quarta rodada sem dados de linha de base real, mesmo motivo estrutural de sempre (95 dias corridos desde a falha inicial de 2026-09-18). Gatilho #1 continua ⏸️ pausado. A reescalação de 09-20 venceu ontem (19/12) sem fato novo que justifique mensagem adicional — mantida como pendência aberta, próxima reescalação natural projetada para ~09–10/01/2027 (padrão de ~21 dias desde 11-28).
 
+### 🚫 Tentativa de coleta 2026-12-21 — nonagésima quinta rodada (2026-12-21 ~12:05 UTC)
+
+- `curl` direto para `example.com` (controle), `www.kayak.com.br`, `www.kiwi.com`, `www.skyscanner.com.br` e `www.google.com` → `403 connect_rejected` em todos, inclusive o controle. Mesmo bloqueio estrutural de rede desde 2026-09-18, agora **96 dias corridos**. Causa e caminho de correção (liberar hosts no ambiente, aprovação humana necessária, diagnosticado em 12-13) seguem sem ação do Fabio.
+- Repositório local encontrado em `HEAD` *detached* no início da sessão (mesmo commit de `origin/master`, sem divergência) — recuperado via `git checkout master && git merge --ff-only origin/master`, fast-forward limpo, nenhum commit perdido (oitava recorrência do sintoma).
+- `WebSearch` (3 buscas: GIG-MXP ago-set/2027, CDG-GIG set/2027, abertura de vendas LATAM/TAP/ITA set/2028): nenhuma trouxe cotação real dentro da janela ago-set/**2027** com origem GIG, 3 passageiros e bagagem despachada. Achados repetem o padrão de sempre — FlyTAP GIG-MXP a partir de €769 / MXP-GIG a partir de €842 (sem data, idênticos a dezenas de rodadas anteriores); FlyTAP GIG-MXP R$ 4.607 / MXP-GIG R$ 6.595 (sem data); AirEuropa GIG-MXP a partir de R$ 6.833 (sem data); Kayak "típico R$ 4.482–6.222", setembro citado de novo entre os meses mais caros (R$ 6.552/6.268); Mundi cita R$ 5.347–6.768 em agosto (dado de ago/2026, ano-base); Momondo teasers GIG-MIL a partir de R$ 2.053 (provável ida isolada). CDG-GIG: Kayak "típico R$ 6.339–8.687, mín. direto R$ 5.303 (datas de 2026)"; Mundi cita média R$ 8.693, mínimo atípico R$ 2.428 (tratar com cautela, provável erro de dado); Decolar LATAM nov/2026 a partir de R$ 3.846 (ano-base) e fev-mar/2027 a partir de R$ 5.290 (ano-alvo, fora da janela ago-set); Air France GIG-Paris a partir de R$ 5.384 (sem data, idêntico a rodadas anteriores). Busca sobre abertura de vendas set/2028: nenhum anúncio de LATAM, TAP ou ITA Airways — resultado nulo idêntico a todas as rodadas desde 10-13; achados laterais só sobre o codeshare LATAM-TAP e a participação societária Lufthansa/ITA Airways, sem relação com calendário de venda de passagens. Nada abaixo do teto R$ 4.457/pax nas condições exigidas; nada que altere a Linha de base por rota. **Sem alerta de janela aberta.**
+- Atualizadas: [[historico-de-precos]] (esta entrada + `atualizado: 2026-12-21`); `log.md`; `hot-cache.md`.
+- **Veredito da sessão: PASSA (Caso A — sem dados novos).** Nonagésima quinta rodada sem dados de linha de base real, mesmo motivo estrutural de sempre (96 dias corridos desde a falha inicial de 2026-09-18). Gatilho #1 continua ⏸️ pausado. Pendência de 09-20 segue sem resposta do Fabio; próxima reescalação natural projetada para ~09–10/01/2027 (sem fato novo que justifique antecipar).
+
 ## Hospedagem
 
 | Data/hora | Cidade | Local | Diária | Noites | Total | Cancelamento | Cozinha | Fonte |
@@ -523,7 +531,7 @@ Preencher quando houver ~5 observações. É o resumo que se consulta na hora da
 | GIG–VCE (Veneza, alternativa de entrada) | R$ 2.060 *(10-22, Momondo, teaser, provável ida isolada — mesma categoria de baixíssima confiança; "mínimo recente" de agregador em 10-23, R$ 4.346, abaixo do teto mas não promovido, ver nota)* | — *(36 obs., 19 rodadas; confirmado 10-11 e 10-14: sem voo direto, mín. 1 conexão)* | **R$ 8.609** *(nomeada pela TAP/flytap.com desde 10-07, sentido VCE→GIG — ano confirmado como 2026 pela própria fonte em 10-15, não 2027; sem relevância como referência para o ano-alvo, mantido como máximo nomeado da série. Mínima i/v explícita atualizada em 10-16: R$ 4.491, TAP/Kayak, sem data de calendário)* | — | — |
 | CDG–GIG (Paris, referência p/ perna de volta) | R$ 3.147 *(unidades e período inconsistentes entre rodadas)* | — | **R$ 9.563** *(10-21, Voe Azul, GIG-Paris, sem data de calendário — supera o máximo anterior de R$ 9.149/09-29; nenhum dos dois tem data confiável em ago-set/2027)* | — *(Trip.com, 10-19, cita setembro como mês mais barato (~€1.094) e julho mais caro (~€1.580), sem ano confirmado; Flypass.ai mudou sua estimativa de setembro pela quarta vez em 10-23, R$ 2.800 — fonte instável, não usar para calibrar; nova âncora 10-25 com ano-alvo 2027 confirmado, Air France R$ 3.262, mas fev-mar, fora da janela ago-set)* | — |
 
-*Ainda não é linha de base utilizável (atualizado 2026-12-20, 94 rodadas desde 09-18).* Precisamos de observações com data de viagem real dentro de ago–set/2027, origem GIG confirmada, 3 passageiros e bagagem despachada — nenhuma rodada até hoje produziu isso. Os valores na tabela acima são apenas estatística descritiva de âncoras de baixa confiança (teasers, médias mensais sem ano, cotações de 1 passageiro, ou ano-base 2026 em vez do ano-alvo 2027) — **não usar para calibrar o gatilho de compra**. Detalhe completo das 78 rodadas e dos achados específicos por data: ver bloco "Histórico consolidado de tentativas" em `## Passagens`, acima.
+*Ainda não é linha de base utilizável (atualizado 2026-12-21, 95 rodadas desde 09-18).* Precisamos de observações com data de viagem real dentro de ago–set/2027, origem GIG confirmada, 3 passageiros e bagagem despachada — nenhuma rodada até hoje produziu isso. Os valores na tabela acima são apenas estatística descritiva de âncoras de baixa confiança (teasers, médias mensais sem ano, cotações de 1 passageiro, ou ano-base 2026 em vez do ano-alvo 2027) — **não usar para calibrar o gatilho de compra**. Detalhe completo das 78 rodadas e dos achados específicos por data: ver bloco "Histórico consolidado de tentativas" em `## Passagens`, acima.
 
 ## Gatilhos armados
 
