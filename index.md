@@ -2,7 +2,7 @@
 
 Catálogo de tudo que existe no cofre. Atualizado a cada ingest. Primeira parada de toda query.
 
-**Estado:** 7 fontes · 33 páginas · 6 funcionários · atualizado em 2026-12-15
+**Estado:** 7 fontes · 33 páginas · 6 funcionários · atualizado em 2026-12-22
 **Domínio:** Agência de Viagem Particular — viabilizar a viagem de família dos Lemos
 **🎯 A viagem:** Itália · Suíça · Disneyland Paris — **set/2028** · **16 dias** (revisado 13/09) — ~R$ 59.400
 
@@ -27,7 +27,7 @@ Catálogo de tudo que existe no cofre. Atualizado a cada ingest. Primeira parada
 
 ## Ofertas
 
-- [[wiki/ofertas/historico-de-precos|Histórico de Preços]] — âncoras de baixa confiança das rotas GIG–Milão/Roma/Veneza/Paris (90 rodadas: 09-18 a 12-16, noventa e um dias corridos, todas com `WebFetch`/`curl` bloqueados para sites de viagem por política de rede do ambiente — bloqueio confirmado como negação de política (403/`connect_rejected`/`ENOTFOUND`), mesmo bloqueio estrutural de sempre; só `WebSearch` funciona). Nenhuma linha de base real de ago–set/2027 estabelecida ainda. Ver notas datadas e o bloco "Histórico consolidado de tentativas" na própria página para o detalhe rodada a rodada; achados recorrentes: sucessivos pares de data "ano certo, mês errado" ou "mês certo, ano errado" nomeados por TAP, Air France e ITA Airways, sem nenhum cair dentro de ago-set/2027; testes periódicos de GIG-MXP em set/2028 não encontram disponibilidade (venda ainda não abriu, projeção ~out/2027). Decisão do Fabio pendente desde 09-20 (87 dias corridos); causa raiz diagnosticada em 12-13 (ambiente roda com rede `limited`, zero hosts liberados; correção exige o Fabio rodar manualmente e aprovar liberação de rede, ou liberar hosts no menu do ambiente) — ainda sem resposta em 12-16. Gatilho nº 1 criado, janela ampliada, **pausado até out/2027** (cias vendem ~330 dias à frente).
+- [[wiki/ofertas/historico-de-precos|Histórico de Preços]] — âncoras de baixa confiança das rotas GIG–Milão/Roma/Veneza/Paris (96 rodadas: 09-18 a 12-22, noventa e sete dias corridos, todas com `WebFetch`/`curl` bloqueados para sites de viagem por política de rede do ambiente — bloqueio confirmado como negação de política (403/`connect_rejected`/`ENOTFOUND`), mesmo bloqueio estrutural de sempre; só `WebSearch` funciona). Nenhuma linha de base real de ago–set/2027 estabelecida ainda, mas a rodada de **12-22 foi a primeira a nomear um par de datas com ano+janela certos simultaneamente** (GIG-FCO 15/set–1/out/2027, R$ 6.005–6.832/pax; CDG-GIG 1–30/set/2027, R$ 5.153–5.543/pax) — ambos 13–24% **acima** do teto de referência de R$ 4.457/pax, ainda 1 pax/sem `WebFetch`, não promovidos a oferta. Ver notas datadas e o bloco "Histórico consolidado de tentativas" na própria página para o detalhe rodada a rodada. Testes periódicos de GIG-MXP em set/2028 não encontram disponibilidade (venda ainda não abriu, projeção ~out/2027). Decisão do Fabio pendente desde 09-20 (93 dias corridos); causa raiz diagnosticada em 12-13 (ambiente roda com rede `limited`, zero hosts liberados; correção exige o Fabio rodar manualmente e aprovar liberação de rede, ou liberar hosts no menu do ambiente) — ainda sem resposta em 12-22. Gatilho nº 1 criado, janela ampliada, **pausado até out/2027** (cias vendem ~330 dias à frente).
 
 ## Logística
 

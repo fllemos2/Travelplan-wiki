@@ -1,6 +1,6 @@
 ---
 tipo: hot-cache
-atualizado: 2026-12-20
+atualizado: 2026-12-22
 janela_palavras: 302
 limite: 500
 ---
@@ -92,17 +92,23 @@ durante a rotina do relatório mensal.
 - Obsidian: Templates → `meta/templates/`; anexos → `raw/assets/`; instalar Dataview
 - Vigilância automática via `/schedule` — só faz sentido a partir de out/2027
 
-### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 95x seguidas: 09-18 a 12-21)
+### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 96x seguidas: 09-18 a 12-22)
 
 O `cacador-ofertas` roda em agendamento autônomo diário, mas **`WebFetch` e `curl` direto estão
-sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-21
-(`curl` para `example.com` (controle), KAYAK, Kiwi, Skyscanner e Google → `403 connect_rejected` em
-todos, inclusive o controle). 95 rodadas seguidas (09-18 a 12-21) com o mesmo resultado.
+sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-22
+(`curl` para `example.com` (controle) e KAYAK → `403 connect_rejected`; `WebFetch` → `ENOTFOUND`).
+96 rodadas seguidas (09-18 a 12-22) com o mesmo resultado.
 Só `WebSearch` funciona para preço, e devolve snippets agregados/cacheados de baixíssima confiança
 (sem data específica confirmada, 1 passageiro, sem bagagem) — **não serve para montar a linha de base
 real de ago–set/2027**.
 
-**🆕 12-21:** **96 dias corridos** de bloqueio idêntico. Sem fato novo desde a reescalação de 12-20;
+**🆕 12-22 — achado inédito nas 96 rodadas anteriores:** Decolar e ITA Airways nomearam, pela primeira
+vez, pares de datas com **ano+janela certos simultaneamente** (não mais "ano certo, mês errado" ou
+"mês certo, ano errado"): GIG-FCO 15/set–1/out/2027 (R$ 6.005–6.832/pax) e CDG-GIG 1–30/set/2027
+(R$ 5.153–5.543/pax). Ambos **13–24% acima** do teto de referência de R$ 4.457/pax — sinal de que o
+preço real pode ficar acima da âncora original, não abaixo. Ainda 1 pax, sem bagagem confirmada, sem
+`WebFetch` de verificação — não promovido a linha de base nem a oferta. Ver [[historico-de-precos]].
+**97 dias corridos** de bloqueio de rede. Sem fato novo na pendência desde a reescalação de 12-20;
 próxima reescalação por push segue projetada para ~09–10/01/2027, sem alteração.
 
 **🆕 Achado lateral 12-18:** ITA Airways historicamente abre vendas do verão europeu com ~6 meses de
