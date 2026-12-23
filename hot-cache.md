@@ -1,6 +1,6 @@
 ---
 tipo: hot-cache
-atualizado: 2026-12-22
+atualizado: 2026-12-23
 janela_palavras: 302
 limite: 500
 ---
@@ -92,12 +92,12 @@ durante a rotina do relatório mensal.
 - Obsidian: Templates → `meta/templates/`; anexos → `raw/assets/`; instalar Dataview
 - Vigilância automática via `/schedule` — só faz sentido a partir de out/2027
 
-### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 96x seguidas: 09-18 a 12-22)
+### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 97x seguidas: 09-18 a 12-23)
 
 O `cacador-ofertas` roda em agendamento autônomo diário, mas **`WebFetch` e `curl` direto estão
-sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-22
-(`curl` para `example.com` (controle) e KAYAK → `403 connect_rejected`; `WebFetch` → `ENOTFOUND`).
-96 rodadas seguidas (09-18 a 12-22) com o mesmo resultado.
+sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-23
+(`curl` para `example.com` (controle) e KAYAK → sem resposta/`403 connect_rejected`; `WebFetch` → `ENOTFOUND`).
+97 rodadas seguidas (09-18 a 12-23) com o mesmo resultado.
 Só `WebSearch` funciona para preço, e devolve snippets agregados/cacheados de baixíssima confiança
 (sem data específica confirmada, 1 passageiro, sem bagagem) — **não serve para montar a linha de base
 real de ago–set/2027**.
@@ -108,7 +108,11 @@ vez, pares de datas com **ano+janela certos simultaneamente** (não mais "ano ce
 (R$ 5.153–5.543/pax). Ambos **13–24% acima** do teto de referência de R$ 4.457/pax — sinal de que o
 preço real pode ficar acima da âncora original, não abaixo. Ainda 1 pax, sem bagagem confirmada, sem
 `WebFetch` de verificação — não promovido a linha de base nem a oferta. Ver [[historico-de-precos]].
-**97 dias corridos** de bloqueio de rede. Sem fato novo na pendência desde a reescalação de 12-20;
+**12-23:** segundo par com ano-alvo 2027 nomeado (ITA Airways/Decolar, GIG-FCO 27/jun–4/jul,
+R$ 6.210/pax), mas fora da janela ago-set — não promovido. Sessão também recuperou 2 commits órfãos
+da rodada de 12-22 que não estavam integrados a `master` localmente (já estavam em `origin/master`,
+nenhum trabalho perdido) — nona recorrência do sintoma de `HEAD` detached.
+**98 dias corridos** de bloqueio de rede. Sem fato novo na pendência desde a reescalação de 12-20;
 próxima reescalação por push segue projetada para ~09–10/01/2027, sem alteração.
 
 **🆕 Achado lateral 12-18:** ITA Airways historicamente abre vendas do verão europeu com ~6 meses de
