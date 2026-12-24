@@ -1508,3 +1508,13 @@ Issue da nonagésima coleta autônoma: https://github.com/fllemos2/Travelplan-wi
 - Pendente: decisão do Fabio sobre as três opções da nota de 09-20 (reduzir frequência / alerta nativo / liberar egress) segue sem resposta. Próxima reescalação natural projetada para ~09–10/01/2027 (sem fato novo que justifique antecipar).
 - Issue GitHub criada via `gh api` (REST — `gh issue create` porcelain continua indisponível, GraphQL não suportado neste ambiente), caso A (sem-dados): https://github.com/fllemos2/Travelplan-wiki/issues/98
 - Commit desta rodada: `77984b5`.
+
+## [2026-12-24] ofertas | Caçador de Ofertas — nonagésima oitava coleta autônoma agendada (bloqueio confirmado pela 98ª vez)
+
+- `curl` direto para `example.com` (controle) e `www.kayak.com.br` → ambos sem resposta (`000`), proxy do agente reporta `connect_rejected, HTTP 403 (this session's network settings don't allow this host)` para os dois. Mesmo bloqueio estrutural de rede desde 2026-09-18 (99 dias corridos). Causa e correção (liberar hosts no ambiente, aprovação do Fabio) seguem sem ação.
+- Git limpo e sincronizado com `origin/master` desde o início da sessão (sem recorrência do sintoma de `HEAD` detached desta vez).
+- `WebSearch` (4 buscas: GIG-MXP ago-set/2027, CDG-GIG set/2027, GIG-FCO set/2027, abertura de vendas set/2028 LATAM/TAP/Air France): nenhuma trouxe cotação real dentro da janela ago-set/2027 com origem GIG, 3 pax e bagagem despachada. GIG-FCO repetiu o achado de 12-22/12-23 (Decolar/LATAM e ITA Airways, 15/set–1/out/2027, R$ 6.005–6.832/pax — ano+janela certos, mas 1 pax/sem bagagem/sem verificação por WebFetch). Resto repete o padrão de ruído de sempre. Nenhuma evidência de abertura de vendas para set/2028.
+- Labels do GitHub ("sem-dados", "oferta", "urgente", "janela-aberta") já existiam no repositório (confirmado via `gh label create`, erro "already exists" ignorado).
+- Atualizadas: [[historico-de-precos]] (nova entrada "nonagésima oitava rodada" + `atualizado: 2026-12-24`); `log.md` (esta entrada); `hot-cache.md`.
+- Veredito: **PASSA (Caso A — sem dados novos que atendam aos 4 critérios de confiança simultaneamente).** Gatilho #1 continua ⏸️ pausado.
+- Pendente: decisão do Fabio sobre as três opções da nota de 09-20 (reduzir frequência / alerta nativo / liberar egress) segue sem resposta. Próxima reescalação natural projetada para ~09–10/01/2027 (sem fato novo que justifique antecipar).
