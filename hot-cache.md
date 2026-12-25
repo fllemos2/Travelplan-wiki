@@ -1,6 +1,6 @@
 ---
 tipo: hot-cache
-atualizado: 2026-12-24
+atualizado: 2026-12-25
 janela_palavras: 302
 limite: 500
 ---
@@ -92,12 +92,13 @@ durante a rotina do relatório mensal.
 - Obsidian: Templates → `meta/templates/`; anexos → `raw/assets/`; instalar Dataview
 - Vigilância automática via `/schedule` — só faz sentido a partir de out/2027
 
-### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 98x seguidas: 09-18 a 12-24)
+### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 99x seguidas: 09-18 a 12-25)
 
 O `cacador-ofertas` roda em agendamento autônomo diário, mas **`WebFetch` e `curl` direto estão
-sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-24
-(`curl` para `example.com` (controle) e KAYAK → sem resposta/`403 connect_rejected` em ambos).
-98 rodadas seguidas (09-18 a 12-24) com o mesmo resultado.
+sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-25
+(`curl` para `example.com` (controle) e KAYAK → sem resposta/`403 connect_rejected` em ambos; `get_environment`
+reconfirma rede `limited`, zero hosts liberados, sessão de rotina não pode trocar de ambiente).
+99 rodadas seguidas (09-18 a 12-25) com o mesmo resultado. **100 dias corridos** de bloqueio ininterrupto.
 Só `WebSearch` funciona para preço, e devolve snippets agregados/cacheados de baixíssima confiança
 (sem data específica confirmada, 1 passageiro, sem bagagem) — **não serve para montar a linha de base
 real de ago–set/2027**.
@@ -114,8 +115,10 @@ da rodada de 12-22 que não estavam integrados a `master` localmente (já estava
 nenhum trabalho perdido) — nona recorrência do sintoma de `HEAD` detached.
 **12-24:** repetiu o achado de 12-22/12-23 para GIG-FCO (mesmos valores), sem achado novo; git limpo
 desta vez, sem recorrência do `HEAD` detached.
-**99 dias corridos** de bloqueio de rede. Sem fato novo na pendência desde a reescalação de 12-20;
-próxima reescalação por push segue projetada para ~09–10/01/2027, sem alteração.
+**12-25:** quarta repetição seguida do mesmo achado GIG-FCO (Decolar R$ 6.005 / ITA R$ 6.832, 15/set–1/out/2027),
+sem valor novo. Marco redondo: **100 dias corridos** de bloqueio de rede desde 09-18. Sem fato novo na
+pendência desde a reescalação de 12-20; próxima reescalação por push segue projetada para ~09–10/01/2027,
+sem alteração.
 
 **🆕 Achado lateral 12-18:** ITA Airways historicamente abre vendas do verão europeu com ~6 meses de
 antecedência (não 330 dias, confirmado via 09-18→28/11/2024 para o verão 2025) — reforça que set/2028

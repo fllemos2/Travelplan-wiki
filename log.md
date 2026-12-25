@@ -1520,3 +1520,11 @@ Issue da nonagésima coleta autônoma: https://github.com/fllemos2/Travelplan-wi
 - Pendente: decisão do Fabio sobre as três opções da nota de 09-20 (reduzir frequência / alerta nativo / liberar egress) segue sem resposta. Próxima reescalação natural projetada para ~09–10/01/2027 (sem fato novo que justifique antecipar).
 - Issue GitHub criada via `gh api` (REST — `gh issue create` porcelain continua indisponível, GraphQL não suportado neste ambiente), caso A (sem-dados): https://github.com/fllemos2/Travelplan-wiki/issues/99
 - Commit desta rodada: `c1ab35a`.
+
+## [2026-12-25] ofertas | Caçador de Ofertas — nonagésima nona coleta autônoma agendada (bloqueio confirmado pela 100ª vez)
+- Rede estrutural (`curl` → `example.com`/`kayak.com.br`): `403 connect_rejected`, confirmado também via `get_environment` (ambiente "Default", rede `limited`, zero hosts liberados; sessão de rotina não pode trocar de ambiente). **100 dias corridos** de bloqueio desde 2026-09-18.
+- Labels GitHub conferidos via `gh api .../labels` (já existiam). Git limpo, `HEAD` em `master` sincronizado com `origin/master`.
+- `WebSearch` (4 buscas: GIG-MXP, CDG-GIG, GIG-FCO ago-set/2027; abertura de vendas set/2028): nenhuma cotação real nas condições exigidas (GIG, 3 pax, bagagem, ano+janela certos). GIG-FCO repete pela 4ª rodada seguida o achado de 12-22 (Decolar 15/set–1/out/2027 R$ 6.005/pax; ITA R$ 6.832/pax — 1 pax, não verificado). Sem abertura de vendas set/2028. Nada abaixo do teto R$ 4.457/pax. **Sem alerta de janela aberta.**
+- Atualizadas: [[historico-de-precos]] (nova entrada "nonagésima nona rodada" + `atualizado: 2026-12-25`); `log.md` (esta entrada); `hot-cache.md`.
+- Veredito: **PASSA (Caso A — sem dados novos que atendam aos 4 critérios de confiança simultaneamente).** Gatilho #1 continua ⏸️ pausado.
+- Pendente: decisão do Fabio sobre as três opções da nota de 09-20 (reduzir frequência / alerta nativo / liberar egress) segue sem resposta, agora há mais de 3 meses. Próxima reescalação natural projetada para ~09–10/01/2027 (sem fato novo que justifique antecipar).
