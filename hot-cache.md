@@ -1,6 +1,6 @@
 ---
 tipo: hot-cache
-atualizado: 2026-12-25
+atualizado: 2026-12-26
 janela_palavras: 302
 limite: 500
 ---
@@ -92,33 +92,30 @@ durante a rotina do relatório mensal.
 - Obsidian: Templates → `meta/templates/`; anexos → `raw/assets/`; instalar Dataview
 - Vigilância automática via `/schedule` — só faz sentido a partir de out/2027
 
-### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 99x seguidas: 09-18 a 12-25)
+### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 100x seguidas: 09-18 a 12-26)
 
 O `cacador-ofertas` roda em agendamento autônomo diário, mas **`WebFetch` e `curl` direto estão
-sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-25
-(`curl` para `example.com` (controle) e KAYAK → sem resposta/`403 connect_rejected` em ambos; `get_environment`
-reconfirma rede `limited`, zero hosts liberados, sessão de rotina não pode trocar de ambiente).
-99 rodadas seguidas (09-18 a 12-25) com o mesmo resultado. **100 dias corridos** de bloqueio ininterrupto.
+sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-26
+(`curl` para `example.com` (controle) e KAYAK → `403 connect_rejected` em ambos, inclusive o controle).
+100 rodadas seguidas (09-18 a 12-26) com o mesmo resultado. **101 dias corridos** de bloqueio ininterrupto.
 Só `WebSearch` funciona para preço, e devolve snippets agregados/cacheados de baixíssima confiança
 (sem data específica confirmada, 1 passageiro, sem bagagem) — **não serve para montar a linha de base
 real de ago–set/2027**.
 
-**🆕 12-22 — achado inédito nas 96 rodadas anteriores:** Decolar e ITA Airways nomearam, pela primeira
-vez, pares de datas com **ano+janela certos simultaneamente** (não mais "ano certo, mês errado" ou
-"mês certo, ano errado"): GIG-FCO 15/set–1/out/2027 (R$ 6.005–6.832/pax) e CDG-GIG 1–30/set/2027
-(R$ 5.153–5.543/pax). Ambos **13–24% acima** do teto de referência de R$ 4.457/pax — sinal de que o
-preço real pode ficar acima da âncora original, não abaixo. Ainda 1 pax, sem bagagem confirmada, sem
-`WebFetch` de verificação — não promovido a linha de base nem a oferta. Ver [[historico-de-precos]].
-**12-23:** segundo par com ano-alvo 2027 nomeado (ITA Airways/Decolar, GIG-FCO 27/jun–4/jul,
-R$ 6.210/pax), mas fora da janela ago-set — não promovido. Sessão também recuperou 2 commits órfãos
-da rodada de 12-22 que não estavam integrados a `master` localmente (já estavam em `origin/master`,
-nenhum trabalho perdido) — nona recorrência do sintoma de `HEAD` detached.
-**12-24:** repetiu o achado de 12-22/12-23 para GIG-FCO (mesmos valores), sem achado novo; git limpo
-desta vez, sem recorrência do `HEAD` detached.
-**12-25:** quarta repetição seguida do mesmo achado GIG-FCO (Decolar R$ 6.005 / ITA R$ 6.832, 15/set–1/out/2027),
-sem valor novo. Marco redondo: **100 dias corridos** de bloqueio de rede desde 09-18. Sem fato novo na
-pendência desde a reescalação de 12-20; próxima reescalação por push segue projetada para ~09–10/01/2027,
-sem alteração.
+**12-22 — achado inédito nas 96 rodadas anteriores:** Decolar e ITA Airways nomearam, pela primeira
+vez, pares de datas com **ano+janela certos simultaneamente**: GIG-FCO 15/set–1/out/2027
+(R$ 6.005–6.832/pax) e CDG-GIG 1–30/set/2027 (R$ 5.153–5.543/pax). Ambos **13–24% acima** do teto de
+referência de R$ 4.457/pax — sinal de que o preço real pode ficar acima da âncora original, não abaixo.
+Ainda 1 pax, sem bagagem confirmada, sem `WebFetch` de verificação — não promovido a linha de base nem
+a oferta. Ver [[historico-de-precos]].
+**12-23 a 12-26:** o achado GIG-FCO (Decolar R$ 6.005 / ITA R$ 6.832, 15/set–1/out/2027) foi
+**reconfirmado em 5 rodadas seguidas**, sem valor novo. O par CDG-GIG não voltou a aparecer depois de
+12-22. Marco redondo em 12-25: **100 dias corridos** de bloqueio de rede desde 09-18.
+**12-26 (rodada 100):** [[historico-de-precos]] compactado de novo (rodadas 89–99, 12-15 a 12-25) —
+mesma manutenção de 12-04 e 12-15, arquivo tinha voltado a passar de ~400 linhas. `HEAD` detached no
+início da sessão (2 commits atrás de `origin/master`), recuperado sem perda via `git fetch` + merge
+fast-forward — décima recorrência do sintoma. Sem fato novo na pendência desde a reescalação de 12-20;
+próxima reescalação por push segue projetada para ~09–10/01/2027, sem alteração.
 
 **🆕 Achado lateral 12-18:** ITA Airways historicamente abre vendas do verão europeu com ~6 meses de
 antecedência (não 330 dias, confirmado via 09-18→28/11/2024 para o verão 2025) — reforça que set/2028
