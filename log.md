@@ -1542,3 +1542,14 @@ Issue da nonagésima coleta autônoma: https://github.com/fllemos2/Travelplan-wi
 - Pendente: decisão do Fabio sobre as três opções da nota de 09-20 (reduzir frequência / alerta nativo / liberar egress) segue sem resposta, agora há mais de 3 meses. Próxima reescalação natural projetada para ~09–10/01/2027 (sem fato novo que justifique antecipar).
 - Issue GitHub criada via `gh api` (REST — `gh issue create` porcelain segue indisponível por depender de GraphQL, confirmado nesta rodada), caso A (sem-dados), label `sem-dados` aplicado via `gh api`: https://github.com/fllemos2/Travelplan-wiki/issues/101
 - Commit desta rodada: `2204578`.
+
+## [2026-12-27] ofertas | Caçador de Ofertas — centésima primeira coleta autônoma agendada (bloqueio confirmado pela 102ª vez)
+
+- `curl` direto via `Bash` para `example.com` (controle), `www.kayak.com.br`, `www.kiwi.com` e `www.google.com/travel/flights` → `403 connect_rejected` em todos, inclusive o controle. Mesmo bloqueio estrutural de rede desde 2026-09-18, agora **102 dias corridos**. Correção (liberar hosts no ambiente, aprovação do Fabio) segue sem ação.
+- Repositório local encontrado em `HEAD` *detached* no início da sessão, 4 commits atrás de `origin/master` — recuperado via `git fetch origin && git checkout master && git merge --ff-only origin/master`, fast-forward limpo, nenhum commit perdido (11ª recorrência do sintoma). Labels do GitHub já existiam, confirmado via `gh label create` (erro "already exists" ignorado).
+- `WebSearch` (4 buscas: GIG-MXP ago-set/2027, CDG-GIG set/2027, GIG-FCO set/2027, abertura de vendas LATAM/TAP/Air France set/2028): nenhuma trouxe cotação real dentro da janela ago-set/2027 com origem GIG, 3 pax e bagagem despachada. GIG-FCO repetiu pela 6ª rodada seguida o achado de 12-22 (Decolar R$ 6.005/pax, ITA Airways R$ 6.832/pax, 15/set–1/out/2027 — ano+janela certos, mas 1 pax, sem bagagem, não verificado por `WebFetch`). Nada abaixo do teto R$ 4.457/pax. Nenhuma evidência de abertura de vendas para set/2028.
+- Atualizadas: [[historico-de-precos]] (nova entrada "centésima primeira rodada" + nota da tabela "Linha de base por rota" + `atualizado: 2026-12-27`); `index.md`; `log.md` (esta entrada); `hot-cache.md`.
+- Veredito: **PASSA (Caso A — sem dados novos que atendam aos 4 critérios de confiança simultaneamente).** Gatilho #1 continua ⏸️ pausado.
+- Pendente: decisão do Fabio sobre as três opções da nota de 09-20 (reduzir frequência / alerta nativo / liberar egress) segue sem resposta, agora há mais de 3 meses. Próxima reescalação natural projetada para ~09–10/01/2027 (sem fato novo que justifique antecipar).
+- Issue GitHub: ver próxima entrada ou nota de atualização abaixo (criada via `gh issue create`/`gh api` ao final desta rodada).
+- Commit desta rodada: (ver hash no push a seguir).
