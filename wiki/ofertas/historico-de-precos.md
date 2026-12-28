@@ -2,7 +2,7 @@
 tipo: conceito
 titulo: Histórico de Preços
 criado: 2026-09-01
-atualizado: 2026-12-26
+atualizado: 2026-12-28
 tags: [ofertas, precos, vigilancia]
 fontes: []
 confianca: alta
@@ -468,6 +468,13 @@ Nenhuma dessas conclusões muda nesta rodada — ver nota consolidada abaixo.
 **Achado de maior relevância do período (12-22, repetido em 12-23/12-24/12-25):** pela primeira vez na série, duas fontes nomearam um par de datas **inteiramente dentro do ano-alvo 2027 e da janela ago-set**: GIG–FCO (Roma) 15/set–1/out/2027, Decolar a partir de **R$ 6.005/pax**, ITA Airways direto a partir de **R$ 6.832/pax**; e CDG–GIG (Paris→Rio) 1–30/set/2027, Decolar/Lufthansa a partir de **R$ 5.153/pax** (12-22, não reconfirmado nas rodadas seguintes). Ambos **13–24% acima** do teto de referência de R$ 4.457/pax — notícia ruim, não boa: sinal de que o preço real de ago-set/2027 pode ficar acima da âncora original, não abaixo. **Não promovido a linha de base nem a oferta:** 1 passageiro (não 3), sem bagagem despachada confirmada, sem verificação por `WebFetch`.
 
 **Nenhum valor comparável** (GIG, data real ago-set/2027, 3 pax, bagagem) ficou abaixo do teto R$ 4.457/pessoa nas 11 rodadas. **Nenhuma evidência de abertura de vendas para set/2028** em nenhuma checagem (resultado nulo desde 10-13). Pendência de 09-20 (reduzir frequência / alerta nativo / liberar egress) seguiu sem resposta do Fabio durante todo o período; marco redondo registrado em 12-25: **100 dias corridos** de bloqueio ininterrupto desde 2026-09-18. Veredito de todas as 11 rodadas: **PASSA (Caso A — sem dados novos que atendam aos 4 critérios de confiança simultaneamente)**.
+
+### 🚫 Tentativa de coleta 2026-12-28 — centésima segunda rodada (2026-12-28 ~12h UTC)
+
+- Rede bloqueada de novo: `curl` para `example.com` (controle) e `www.kiwi.com` → ambos `403 connect_rejected` (CONNECT tunnel failed) pelo proxy da sessão. `WebFetch` direto no Kayak → `ENOTFOUND`. `get_environment` reconfirma: ambiente "Default", rede `limited`, zero hosts liberados. **103 dias corridos** de bloqueio desde 2026-09-18.
+- Repositório local estava sincronizado com `origin/master` no início da sessão (sem `HEAD` detached desta vez).
+- `WebSearch` (4 buscas: GIG-MXP, CDG-GIG, GIG-FCO, abertura de vendas set/2028): nenhuma trouxe cotação com os 4 critérios de confiança simultâneos (GIG, data real ago-set/2027, 3 pax, bagagem). GIG-FCO **repete pela sétima rodada seguida** o achado de 12-22 a 12-27 — Decolar 15/set–1/out/2027 a partir de R$ 6.005/pax, ITA Airways direto mesmas datas R$ 6.832/pax (ano+janela certos, mas 1 pax, sem bagagem confirmada, não verificado por `WebFetch`) — seguem 13–24% acima do teto de R$ 4.457. CDG–GIG repetiu o mesmo par (Decolar R$ 5.510/pax, Lufthansa R$ 5.153/pax, 1–30/set/2027), mesma ressalva de confiança. GIG-MXP só repetiu teasers e médias mensais sem ano já vistas em dezenas de rodadas anteriores. Busca de abertura de vendas set/2028: nenhum anúncio de LATAM, TAP ou Air France — resultado nulo idêntico a todas as rodadas desde 10-13. Nada abaixo do teto nas condições exigidas; nada que altere a Linha de base por rota. **Sem alerta de janela aberta.**
+- **Veredito: PASSA (Caso A — sem dados novos que atendam aos 4 critérios simultaneamente).** Pendência de 09-20 (reduzir frequência / alerta nativo / liberar egress) segue sem resposta do Fabio, agora há mais de 3 meses; próxima reescalação natural projetada para ~09–10/01/2027, sem alteração.
 
 ### 🚫 Tentativa de coleta 2026-12-27 — centésima primeira rodada (2026-12-27 ~12h UTC)
 

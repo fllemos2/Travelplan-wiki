@@ -1553,3 +1553,7 @@ Issue da nonagésima coleta autônoma: https://github.com/fllemos2/Travelplan-wi
 - Pendente: decisão do Fabio sobre as três opções da nota de 09-20 (reduzir frequência / alerta nativo / liberar egress) segue sem resposta, agora há mais de 3 meses. Próxima reescalação natural projetada para ~09–10/01/2027 (sem fato novo que justifique antecipar).
 - Issue GitHub criada via `gh api` (REST — `gh issue create` porcelain segue indisponível por depender de GraphQL, confirmado nesta rodada), caso A (sem-dados), label `sem-dados`: https://github.com/fllemos2/Travelplan-wiki/issues/102
 - Commit desta rodada: `1dcb630`.
+
+## [2026-12-28] ofertas | Caçador de Ofertas — centésima segunda coleta autônoma agendada (bloqueio confirmado pela 103ª vez)
+
+Rotina diária (GIG-MXP, CDG-GIG, GIG-FCO ago-set/2027 + checagem de abertura set/2028). Rede do ambiente "Default" segue `limited` com zero hosts liberados (`curl`→403, `WebFetch`→ENOTFOUND) — 103 dias corridos de bloqueio desde 09-18. `WebSearch` segue único canal funcional; nenhum valor novo que bata os 4 critérios de confiança (GIG, data real 2027, 3 pax, bagagem). GIG-FCO repete pela 7ª rodada seguida o achado de 12-22 (Decolar R$ 6.005/ITA R$ 6.832, 15/set–1/out/2027, 13–24% acima do teto). Sem evidência de abertura de vendas set/2028. Veredito: PASSA (Caso A). Atualizados: `wiki/ofertas/historico-de-precos.md`, `hot-cache.md`. Issue de notificação criada no GitHub (ver link no commit).
