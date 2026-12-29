@@ -1,6 +1,6 @@
 ---
 tipo: hot-cache
-atualizado: 2026-12-28
+atualizado: 2026-12-29
 janela_palavras: 302
 limite: 500
 ---
@@ -92,13 +92,13 @@ durante a rotina do relatório mensal.
 - Obsidian: Templates → `meta/templates/`; anexos → `raw/assets/`; instalar Dataview
 - Vigilância automática via `/schedule` — só faz sentido a partir de out/2027
 
-### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 102x seguidas: 09-18 a 12-28)
+### 🚫 Coleta autônoma de preços — bloqueio de rede estrutural (confirmado 103x seguidas: 09-18 a 12-29)
 
 O `cacador-ofertas` roda em agendamento autônomo diário, mas **`WebFetch` e `curl` direto estão
-sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-28
-(`curl` para `example.com` (controle) e Kiwi → `403 connect_rejected`; `WebFetch` no Kayak → `ENOTFOUND`;
-`get_environment` reconfirma rede `limited`, zero hosts). 102 rodadas seguidas (09-18 a 12-28) com o
-mesmo resultado. **103 dias corridos** de bloqueio ininterrupto.
+sistematicamente bloqueados** para qualquer domínio externo de viagem — confirmado de novo em 12-29
+(`curl` para `example.com` (controle) e Kiwi/skypicker → `403 connect_rejected`; `get_environment`
+reconfirma rede `limited`, zero hosts). 103 rodadas seguidas (09-18 a 12-29) com o
+mesmo resultado. **104 dias corridos** de bloqueio ininterrupto.
 Só `WebSearch` funciona para preço, e devolve snippets agregados/cacheados de baixíssima confiança
 (sem data específica confirmada, 1 passageiro, sem bagagem) — **não serve para montar a linha de base
 real de ago–set/2027**.
@@ -124,6 +124,8 @@ novo na pendência desde a reescalação de 12-20; próxima reescalação por pu
 **12-28 (rodada 102):** mesmo resultado — achado GIG-FCO reconfirmado pela 7ª rodada seguida, CDG-GIG
 também reconfirmado. `HEAD` **não** estava detached desta vez (repo sincronizado ao abrir). Sem fato
 novo na pendência; reescalação segue projetada para ~09–10/01/2027.
+**12-29 (rodada 103):** mesmo resultado — achado GIG-FCO reconfirmado pela 8ª rodada seguida. `HEAD`
+não estava detached. Sem fato novo na pendência; reescalação segue projetada para ~09–10/01/2027.
 
 **🆕 Achado lateral 12-18:** ITA Airways historicamente abre vendas do verão europeu com ~6 meses de
 antecedência (não 330 dias, confirmado via 09-18→28/11/2024 para o verão 2025) — reforça que set/2028
