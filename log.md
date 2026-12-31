@@ -1584,4 +1584,4 @@ Rotina diária (GIG-MXP, CDG-GIG, GIG-FCO ago-set/2027 + checagem de abertura se
 
 ## [2026-12-31] ofertas | Caçador de Ofertas — registro da Issue #106 e hash do commit da 105ª coleta
 
-Issue de notificação: https://github.com/fllemos2/Travelplan-wiki/issues/106 (label sem-dados, Caso A). Commit da coleta: 443af3815c86edf (ver `git log` para o hash completo).
+Issue de notificação: https://github.com/fllemos2/Travelplan-wiki/issues/106 (label sem-dados, Caso A). Commit da coleta: 443af38cc814e9f00758016a4f396ad6e36f7ed7.
