@@ -1585,3 +1585,7 @@ Rotina diária (GIG-MXP, CDG-GIG, GIG-FCO ago-set/2027 + checagem de abertura se
 ## [2026-12-31] ofertas | Caçador de Ofertas — registro da Issue #106 e hash do commit da 105ª coleta
 
 Issue de notificação: https://github.com/fllemos2/Travelplan-wiki/issues/106 (label sem-dados, Caso A). Commit da coleta: 443af38cc814e9f00758016a4f396ad6e36f7ed7.
+
+## [2027-01-01] ofertas | Caçador de Ofertas — centésima sexta coleta autônoma agendada (bloqueio confirmado pela 107ª vez)
+
+Rotina diária (GIG-MXP, CDG-GIG, GIG-FCO ago-set/2027 + checagem de abertura set/2028). Rede do ambiente "Default" segue `limited` com zero hosts liberados (`curl`→403 `connect_rejected`, inclusive `example.com` de controle, `www.kiwi.com` e `www.kayak.com.br`) — 107 dias corridos de bloqueio desde 09-18. `WebSearch` segue único canal funcional; nenhum valor novo que bata os 4 critérios de confiança (GIG, data real 2027, 3 pax, bagagem). GIG-FCO repete pela 11ª rodada seguida o achado de 12-22 (Decolar R$ 6.005/pax, ITA Airways direto R$ 6.832/pax, 15/set–1/out/2027); CDG-GIG reconfirma o mesmo par de 1–30/set/2027 (R$ 5.153–5.510/pax, Decolar/Lufthansa). Sem evidência de abertura de vendas set/2028. Veredito: PASSA (Caso A). Atualizados: `wiki/ofertas/historico-de-precos.md`, `hot-cache.md`. Issue de notificação a criar no GitHub (ver próxima entrada no log com o link).

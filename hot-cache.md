@@ -1,6 +1,6 @@
 ---
 tipo: hot-cache
-atualizado: 2026-12-31
+atualizado: 2027-01-01
 janela_palavras: 302
 limite: 500
 ---
@@ -162,7 +162,11 @@ passagem especificamente — **opção (c) agora tem um caminho técnico concret
 **Pipeline de git:** repositório local encontrado em `HEAD detached` no início da 87ª rodada (12-13),
 4 commits atrás de `origin/master` (rodadas anteriores já enviadas). Recuperado via `git fetch` +
 `git checkout master && git merge --ff-only origin/master` — fast-forward limpo, nenhum commit perdido.
-Detalhe completo em [[historico-de-precos]], nota de 2026-12-13.
+Detalhe completo em [[historico-de-precos]], nota de 2026-12-13. **106ª rodada (2027-01-01):** repositório
+sincronizado normalmente, sem `HEAD detached`. Rede segue bloqueada (107 dias corridos desde 09-18), mesmo
+padrão de sempre — GIG-FCO reconfirma pela 11ª vez o par 15/set–1/out/2027 (R$ 6.005–6.832/pax), CDG-GIG
+reconfirma 1–30/set/2027 (R$ 5.153–5.510/pax), nenhum sob os 4 critérios plenos. Reescalação da pendência
+de 09-20 ao Fabio projetada para ~09–10/01/2027, a poucos dias desta rodada.
 
 **Pendência de manutenção — RESOLVIDA em 12-04:** [[historico-de-precos]] tinha passado de 1.487 linhas
 (acima do limite de ~400 linhas do `CLAUDE.md` §2) por causa de 77 entradas diárias quase idênticas.
