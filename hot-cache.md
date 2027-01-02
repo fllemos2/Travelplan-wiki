@@ -1,6 +1,6 @@
 ---
 tipo: hot-cache
-atualizado: 2027-01-01
+atualizado: 2027-01-02
 janela_palavras: 302
 limite: 500
 ---
@@ -167,6 +167,14 @@ sincronizado normalmente, sem `HEAD detached`. Rede segue bloqueada (107 dias co
 padrão de sempre — GIG-FCO reconfirma pela 11ª vez o par 15/set–1/out/2027 (R$ 6.005–6.832/pax), CDG-GIG
 reconfirma 1–30/set/2027 (R$ 5.153–5.510/pax), nenhum sob os 4 critérios plenos. Reescalação da pendência
 de 09-20 ao Fabio projetada para ~09–10/01/2027, a poucos dias desta rodada.
+**107ª rodada (2027-01-02):** `HEAD` detached de novo ao abrir (2 commits atrás de `origin/master`),
+recuperado sem perda via `checkout master` + `merge --ff-only` — 12ª recorrência do sintoma. Rede segue
+bloqueada (108 dias corridos desde 09-18; `curl`→403 `connect_rejected` confirmado como negação de
+política via `/root/.ccr/README.md`, `WebFetch`→`ENOTFOUND` em Kayak/Google/Kiwi). GIG-FCO reconfirma
+pela 12ª vez o par 15/set–1/out/2027 (R$ 6.832/pax). CDG-GIG **não reapareceu** nesta busca específica
+(lacuna da rodada, não retratação — nenhuma fonte contradisse o achado anterior). Nenhum valor sob os
+4 critérios plenos. Reescalação da pendência de 09-20 ao Fabio (>3 meses sem resposta) projetada para
+~09–10/01/2027, a 7–8 dias desta rodada.
 
 **Pendência de manutenção — RESOLVIDA em 12-04:** [[historico-de-precos]] tinha passado de 1.487 linhas
 (acima do limite de ~400 linhas do `CLAUDE.md` §2) por causa de 77 entradas diárias quase idênticas.
